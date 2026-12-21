@@ -1,0 +1,291 @@
+{
+ "base-coupe-back": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "aaa08910",
+  "thumb": "aaa08910"
+ },
+ "base-coupe-front": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "c9c84041",
+  "thumb": "c9c84041"
+ },
+ "base-tub-back": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "58222d69",
+  "thumb": "58222d69"
+ },
+ "base-tub-front": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "6143e40b",
+  "thumb": "6143e40b"
+ },
+ "base-wafer-back": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "f2a92f8c",
+  "thumb": "f2a92f8c"
+ },
+ "base-wafer-front": {
+  "w": 1012,
+  "h": 1334,
+  "widths": [
+   220,
+   560,
+   1000
+  ],
+  "hash": "a16be6bb",
+  "thumb": "a16be6bb"
+ },
+ "hero-tall": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800
+  ],
+  "hash": "cf07e791"
+ },
+ "hero-wide": {
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "hash": "a99dff2c"
+ },
+ "menu-cone": {
+  "w": 1800,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ],
+  "hash": "f275fc8f"
+ },
+ "menu-pot": {
+  "w": 2400,
+  "h": 3600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "hash": "714ce893"
+ },
+ "menu-ripple": {
+  "w": 3200,
+  "h": 3000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "hash": "613d4d13"
+ },
+ "sauce-caramel": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "6140900a",
+  "thumb": "6140900a6ef27b09f74a90c6"
+ },
+ "sauce-condensed": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "d549b8d9",
+  "thumb": "d549b8d96ef27b09f74a90c6"
+ },
+ "sauce-fudge": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "d03ba2fe",
+  "thumb": "d03ba2fe6ef27b09f74a90c6"
+ },
+ "sauce-raspberry": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "c9c585f8",
+  "thumb": "c9c585f86ef27b09f74a90c6"
+ },
+ "scoop-blackcurrant": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "b3383889",
+  "thumb": "b3383889"
+ },
+ "scoop-chocolate": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "f74a90c6",
+  "thumb": "f74a90c6"
+ },
+ "scoop-clotted": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "6ef27b09",
+  "thumb": "6ef27b09"
+ },
+ "scoop-custard": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "d7291ddd",
+  "thumb": "d7291ddd"
+ },
+ "scoop-pistachio": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "e644133f",
+  "thumb": "e644133f"
+ },
+ "scoop-strawberry": {
+  "w": 959,
+  "h": 779,
+  "widths": [
+   220,
+   440,
+   800
+  ],
+  "hash": "a68ac150",
+  "thumb": "a68ac150"
+ },
+ "story": {
+  "w": 3200,
+  "h": 4800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800,
+   2400
+  ],
+  "hash": "b56c7bb2"
+ },
+ "topping-cherry": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "a93c4ae7",
+  "thumb": "a93c4ae76ef27b09f74a90c6"
+ },
+ "topping-curl": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "5531a455",
+  "thumb": "5531a4556ef27b09f74a90c6"
+ },
+ "topping-honeycomb": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "ae508e32",
+  "thumb": "ae508e326ef27b09f74a90c6"
+ },
+ "topping-pistachio": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "5bd40750",
+  "thumb": "5bd407506ef27b09f74a90c6"
+ },
+ "topping-sprinkles": {
+  "w": 736,
+  "h": 966,
+  "widths": [
+   220,
+   560
+  ],
+  "hash": "78f454fa",
+  "thumb": "78f454fa6ef27b09f74a90c6"
+ }
+}
