@@ -1,0 +1,2960 @@
+[
+ {
+  "ref": "4.1.1.1",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Atoms, elements and compounds",
+  "summary": "What atoms, elements and compounds are; chemical symbols and formulae; naming compounds; writing word equations and balanced symbol equations.",
+  "higher": "part",
+  "higherParts": [
+   "writing balanced half equations and ionic equations."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 18,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.1.1.2",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Mixtures",
+  "summary": "A mixture is not chemically joined, so physical methods can separate it: filtration, crystallisation, simple and fractional distillation, chromatography. Choose the right one for a given mixture.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 19,
+  "relatedRefs": [
+   "AT 4",
+   "WS 2.2",
+   "WS 2.3"
+  ]
+ },
+ {
+  "ref": "4.1.1.3",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "The development of the model of the atom",
+  "summary": "How ideas about the atom changed: solid sphere, plum pudding, nuclear model, Bohr's energy levels, protons, then Chadwick's neutrons, and which evidence caused each change. Compare the plum pudding and nuclear models.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 19,
+  "relatedRefs": [
+   "WS 1.1",
+   "WS 1.2",
+   "WS 1.6"
+  ]
+ },
+ {
+  "ref": "4.1.1.4",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Relative electrical charges of subatomic particles",
+  "summary": "Charges of protons, neutrons and electrons; why an atom is neutral overall; atomic number is the number of protons.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 20,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.1.5",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Size and mass of atoms",
+  "summary": "How tiny atoms and nuclei are, including standard form and nanometres; relative masses of the particles; mass number; isotopes; working out protons, neutrons and electrons in atoms and ions.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 21,
+  "relatedRefs": [
+   "MS 1b",
+   "MS 1d",
+   "WS 4.3",
+   "WS 4.4"
+  ]
+ },
+ {
+  "ref": "4.1.1.6",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Relative atomic mass",
+  "summary": "Relative atomic mass is an average weighted by how common each isotope is. Calculate it from percentage abundances.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 21,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.1.1.7",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes",
+  "title": "Electronic structure",
+  "summary": "How electrons fill shells (energy levels) for the first 20 elements, shown as numbers such as 2,8,1 or as a diagram.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 22,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.2.1",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "The periodic table",
+  "summary": "The table is in atomic number order. Elements in one group have the same number of outer electrons, so they react alike. Predict reactions from an element's position.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 22,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.2.2",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "Development of the periodic table",
+  "summary": "Early tables used atomic weight and had faults. Mendeleev left gaps and swapped some elements; later discoveries and isotopes showed why he was right.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 23,
+  "relatedRefs": [
+   "WS 1.1",
+   "WS 1.6"
+  ]
+ },
+ {
+  "ref": "4.1.2.3",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "Metals and non-metals",
+  "summary": "Metals form positive ions and sit to the left and bottom; non-metals do not and sit to the right and top. Compare their properties and link them to electron arrangement.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 23,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.1.2.4",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "Group 0",
+  "summary": "Noble gases are unreactive because their outer shells are full. Boiling point rises down the group.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 24,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.2.5",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "Group 1",
+  "summary": "Alkali metals have one outer electron. How lithium, sodium and potassium react with oxygen, chlorine and water, and why reactivity rises down the group.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 24,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.2.6",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.2 The periodic table",
+  "title": "Group 7",
+  "summary": "Halogens have seven outer electrons and exist as pairs of atoms. Reactivity falls and melting and boiling points rise down the group. A more reactive halogen displaces a less reactive one.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 25,
+  "relatedRefs": [
+   "AT 6",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.1.3.1",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.3 Properties of transition metals",
+  "title": "Comparison with Group 1 elements",
+  "summary": "Compare transition metals (Cr, Mn, Fe, Co, Ni, Cu) with Group 1 for melting point, density, strength, hardness and reactivity.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 25,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.1.3.2",
+  "kind": "content",
+  "topicRef": "4.1",
+  "section": "4.1.3 Properties of transition metals",
+  "title": "Typical properties",
+  "summary": "Transition elements form ions with different charges, make coloured compounds and work as catalysts, with examples.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 26,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.1.1",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.1 Chemical bonds, ionic, covalent and metallic",
+  "title": "Chemical bonds",
+  "summary": "The three strong bonds: ionic (oppositely charged ions), covalent (shared pairs of electrons) and metallic (shared delocalised electrons), and which kinds of element form each.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 26,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.1.2",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.1 Chemical bonds, ionic, covalent and metallic",
+  "title": "Ionic bonding",
+  "summary": "Metals lose outer electrons and non-metals gain them, making ions with noble gas arrangements. Draw dot and cross diagrams and work out ion charges for Groups 1, 2, 6 and 7.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 27,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.1.3",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.1 Chemical bonds, ionic, covalent and metallic",
+  "title": "Ionic compounds",
+  "summary": "An ionic compound is a giant lattice held by attraction in all directions. Read different types of diagram, know their limitations, and find the empirical formula from one.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 27,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 4a",
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.1.4",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.1 Chemical bonds, ionic, covalent and metallic",
+  "title": "Covalent bonding",
+  "summary": "Sharing electron pairs makes strong covalent bonds in small molecules, polymers and giant structures. Draw dot and cross diagrams for H2, Cl2, O2, N2, HCl, H2O, NH3 and CH4, and find molecular formulae from models.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 29,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.1.5",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.1 Chemical bonds, ionic, covalent and metallic",
+  "title": "Metallic bonding",
+  "summary": "Metals are giant regular structures of atoms whose outer electrons are delocalised, which gives strong metallic bonds.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 30,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.2.1",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "The three states of matter",
+  "summary": "Solids, liquids and gases in the particle model; energy and forces when state changes; predict the state at a given temperature.",
+  "higher": "part",
+  "higherParts": [
+   "limitations of the model (no forces shown, all particles drawn as solid spheres)."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 31,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.2.2",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "State symbols",
+  "summary": "Use (s), (l), (g) and (aq) correctly in equations.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 32,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.2.3",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Properties of ionic compounds",
+  "summary": "Why ionic compounds have high melting and boiling points, and why they conduct when molten or dissolved but not when solid.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 32,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.2.4",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Properties of small molecules",
+  "summary": "Why small-molecule substances melt and boil at low temperatures: weak forces between molecules are overcome, not covalent bonds. Bigger molecules have stronger forces. Why they do not conduct.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 32,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.2.5",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Polymers",
+  "summary": "Polymers are very large covalent molecules with fairly strong forces between them, so they are solid at room temperature. Recognise them from diagrams.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 33,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.2.6",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Giant covalent structures",
+  "summary": "Diamond, graphite and silicon dioxide have very high melting points because many strong covalent bonds must be broken. Recognise giant covalent structures from diagrams.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 33,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.2.7",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Properties of metals and alloys",
+  "summary": "Why metals have high melting points and can be bent, and why alloys are harder: different-sized atoms distort the layers.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 33,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.2.8",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.2 How bonding and structure are related to the properties of substances",
+  "title": "Metals as conductors",
+  "summary": "Delocalised electrons carry charge and energy, so metals conduct electricity and heat.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 33,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.2.3.1",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.3 Structure and bonding of carbon",
+  "title": "Diamond",
+  "summary": "Each carbon atom in diamond has four covalent bonds, which explains why it is hard, has a very high melting point and does not conduct.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 34,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.3.2",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.3 Structure and bonding of carbon",
+  "title": "Graphite",
+  "summary": "Each carbon atom in graphite has three bonds in layers of hexagons, with one delocalised electron. This explains why it is slippery and conducts.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 34,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.2.3.3",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.3 Structure and bonding of carbon",
+  "title": "Graphene and fullerenes",
+  "summary": "Graphene is one layer of graphite. Fullerenes, including C60 and carbon nanotubes, are hollow. Their structures, properties and uses.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 35,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2",
+   "WS 1.4"
+  ]
+ },
+ {
+  "ref": "4.2.4.1",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.4 Bulk and surface properties of matter including nanoparticles",
+  "title": "Sizes of particles and their properties",
+  "summary": "Nanoparticles are 1 to 100 nm across. Compare them with atoms, fine particles and coarse particles, and calculate surface area to volume ratios to explain their unusual properties.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 35,
+  "relatedRefs": [
+   "MS 1b",
+   "MS 1c",
+   "MS 1d",
+   "MS 2h",
+   "MS 5c",
+   "WS 1.2",
+   "WS 1.4",
+   "WS 4.1",
+   "WS 4.2",
+   "WS 4.3",
+   "WS 4.4",
+   "WS 4.5"
+  ]
+ },
+ {
+  "ref": "4.2.4.2",
+  "kind": "content",
+  "topicRef": "4.2",
+  "section": "4.2.4 Bulk and surface properties of matter including nanoparticles",
+  "title": "Uses of nanoparticles",
+  "summary": "Uses of nanoparticles, such as medicine, electronics, sun cream and catalysts, weighed against possible risks.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 36,
+  "relatedRefs": [
+   "WS 1.3",
+   "WS 1.4",
+   "WS 1.5"
+  ]
+ },
+ {
+  "ref": "4.3.1.1",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.1 Chemical measurements, conservation of mass and the quantitative interpretation of chemical equations",
+  "title": "Conservation of mass and balanced chemical equations",
+  "summary": "Atoms are not made or lost in a reaction, so total mass stays the same and equations must balance. What the big and small numbers in an equation mean.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 37,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.3.1.2",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.1 Chemical measurements, conservation of mass and the quantitative interpretation of chemical equations",
+  "title": "Relative formula mass",
+  "summary": "Add relative atomic masses to get relative formula mass (Mr). Totals match on both sides of a balanced equation. Calculate percentage by mass.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 37,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.3.1.3",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.1 Chemical measurements, conservation of mass and the quantitative interpretation of chemical equations",
+  "title": "Mass changes when a reactant or product is a gas",
+  "summary": "Why mass can seem to rise or fall when a gas is taken in or escapes, explained with the equation and particles.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 37,
+  "relatedRefs": [
+   "AT 1",
+   "AT 2",
+   "AT 6"
+  ]
+ },
+ {
+  "ref": "4.3.1.4",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.1 Chemical measurements, conservation of mass and the quantitative interpretation of chemical equations",
+  "title": "Chemical measurements",
+  "summary": "Every measurement has some uncertainty. Show the spread of results and estimate uncertainty from the range about the mean.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 38,
+  "relatedRefs": [
+   "WS 3.4"
+  ]
+ },
+ {
+  "ref": "4.3.2.1",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.2 Use of amount of substance in relation to masses of pure substances",
+  "title": "Moles",
+  "summary": "The mole, the Avogadro constant (6.02 x 10²³), and converting between mass and moles using Mr.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 38,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1b",
+   "MS 1c",
+   "MS 2a",
+   "MS 3a",
+   "MS 3b",
+   "WS 4.1",
+   "WS 4.2",
+   "WS 4.3",
+   "WS 4.5",
+   "WS 4.6"
+  ]
+ },
+ {
+  "ref": "4.3.2.2",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.2 Use of amount of substance in relation to masses of pure substances",
+  "title": "Amounts of substances in equations",
+  "summary": "Use a balanced equation as a recipe in moles to calculate masses of reactants or products.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 39,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 3b",
+   "MS 3c"
+  ]
+ },
+ {
+  "ref": "4.3.2.3",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.2 Use of amount of substance in relation to masses of pure substances",
+  "title": "Using moles to balance equations",
+  "summary": "Turn masses into moles, then into a whole-number ratio, to find the balancing numbers.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 39,
+  "relatedRefs": [
+   "MS 3b",
+   "MS 3c"
+  ]
+ },
+ {
+  "ref": "4.3.2.4",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.2 Use of amount of substance in relation to masses of pure substances",
+  "title": "Limiting reactants",
+  "summary": "The reactant that runs out first limits how much product forms. Explain and work out its effect in moles or grams.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 40,
+  "relatedRefs": [
+   "WS 4.1"
+  ]
+ },
+ {
+  "ref": "4.3.2.5",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.2 Use of amount of substance in relation to masses of pure substances",
+  "title": "Concentration of solutions",
+  "summary": "Concentration in g/dm³, and finding the mass of solute in a given volume.",
+  "higher": "part",
+  "higherParts": [
+   "explaining how concentration depends on both the mass of solute and the volume of solution."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 40,
+  "relatedRefs": [
+   "MS 1c",
+   "MS 3b"
+  ]
+ },
+ {
+  "ref": "4.3.3.1",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.3 Yield and atom economy of chemical reactions",
+  "title": "Percentage yield",
+  "summary": "Why you rarely get all the product you expect, and how to calculate percentage yield.",
+  "higher": "part",
+  "higherParts": [
+   "calculating the theoretical mass of product from a balanced equation."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 41,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 2a",
+   "MS 3b",
+   "WS 4.2",
+   "WS 4.6"
+  ]
+ },
+ {
+  "ref": "4.3.3.2",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": "4.3.3 Yield and atom economy of chemical reactions",
+  "title": "Atom economy",
+  "summary": "Atom economy shows how much of the starting material ends up as useful product. Calculate it from a balanced equation.",
+  "higher": "part",
+  "higherParts": [
+   "choosing a reaction route using atom economy, yield, rate, equilibrium and by-products."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 41,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 3b",
+   "WS 4.2",
+   "WS 4.6"
+  ]
+ },
+ {
+  "ref": "4.3.4",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": null,
+  "title": "Using concentrations of solutions in mol/dm³",
+  "summary": "Concentration in mol/dm³: moles or mass of solute in a volume, and finding an unknown concentration from reacting volumes.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 42,
+  "relatedRefs": [
+   "AT 1",
+   "AT 3",
+   "AT 8",
+   "MS 1a",
+   "MS 1c",
+   "MS 3b",
+   "MS 3c",
+   "WS 4.2",
+   "WS 4.3",
+   "WS 4.6"
+  ]
+ },
+ {
+  "ref": "4.3.5",
+  "kind": "content",
+  "topicRef": "4.3",
+  "section": null,
+  "title": "Use of amount of substance in relation to volumes of gases",
+  "summary": "One mole of any gas takes up 24 dm³ at room temperature and pressure. Calculate gas volumes from masses and from balanced equations.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 43,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 3b",
+   "MS 3c",
+   "WS 1.2",
+   "WS 4.1",
+   "WS 4.2",
+   "WS 4.3",
+   "WS 4.6"
+  ]
+ },
+ {
+  "ref": "4.4.1.1",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.1 Reactivity of metals",
+  "title": "Metal oxides",
+  "summary": "Metals gain oxygen to form oxides, which is oxidation. Reduction is losing oxygen.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 43,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.1.2",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.1 Reactivity of metals",
+  "title": "The reactivity series",
+  "summary": "The order of potassium, sodium, lithium, calcium, magnesium, zinc, iron and copper, based on how they react with water and dilute acid; link to forming positive ions; displacement.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 44,
+  "relatedRefs": [
+   "AT 6"
+  ]
+ },
+ {
+  "ref": "4.4.1.3",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.1 Reactivity of metals",
+  "title": "Extraction of metals and reduction",
+  "summary": "Very unreactive metals are found as the metal. Metals below carbon are extracted by heating the oxide with carbon. Say what is oxidised and what is reduced.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 45,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.1.4",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.1 Reactivity of metals",
+  "title": "Oxidation and reduction in terms of electrons",
+  "summary": "Oxidation is losing electrons and reduction is gaining them. Write ionic equations for displacement and spot what is oxidised and reduced.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 45,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.2.1",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "Reactions of acids with metals",
+  "summary": "Magnesium, zinc and iron react with hydrochloric and sulfuric acid to make a salt and hydrogen.",
+  "higher": "part",
+  "higherParts": [
+   "explaining these as redox reactions by electron transfer."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 46,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.2.2",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "Neutralisation of acids and salt production",
+  "summary": "Acids react with alkalis and bases to give a salt and water, and with carbonates to give carbon dioxide too. Name the salt and work out its formula from its ions.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 46,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.2.3",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "Soluble salts",
+  "summary": "How to make a pure, dry soluble salt: react an acid with excess insoluble solid, filter, then crystallise.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 47,
+  "relatedRefs": [
+   "RP1"
+  ]
+ },
+ {
+  "ref": "4.4.2.4",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "The pH scale and neutralisation",
+  "summary": "Acids give H+ ions and alkalis give OH- ions. The 0 to 14 pH scale, how to measure it, and neutralisation as H+ and OH- making water.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 47,
+  "relatedRefs": [
+   "AT 3"
+  ]
+ },
+ {
+  "ref": "4.4.2.5",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "Titrations",
+  "summary": "How to carry out a titration with a strong acid and a strong alkali to find accurate reacting volumes.",
+  "higher": "part",
+  "higherParts": [
+   "calculating concentrations from titration results in mol/dm³ and g/dm³."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 48,
+  "relatedRefs": [
+   "RP2"
+  ]
+ },
+ {
+  "ref": "4.4.2.6",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.2 Reactions of acids",
+  "title": "Strong and weak acids",
+  "summary": "Strong acids ionise completely and weak acids only partly, which is different from concentrated and dilute. Each drop of 1 in pH means ten times more H+ ions.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 48,
+  "relatedRefs": [
+   "AT 8",
+   "MS 2h"
+  ]
+ },
+ {
+  "ref": "4.4.3.1",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.3 Electrolysis",
+  "title": "The process of electrolysis",
+  "summary": "Molten or dissolved ionic compounds conduct because their ions can move. Positive ions go to the cathode and negative ions to the anode, where they become elements.",
+  "higher": "part",
+  "higherParts": [
+   "half equations for the electrodes, throughout 4.4.3."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 49,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.3.2",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.3 Electrolysis",
+  "title": "Electrolysis of molten ionic compounds",
+  "summary": "Predict the products when a simple molten ionic compound is electrolysed: metal at the cathode, non-metal at the anode.",
+  "higher": "part",
+  "higherParts": [
+   "the half equations."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 49,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.3.3",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.3 Electrolysis",
+  "title": "Using electrolysis to extract metals",
+  "summary": "Why reactive metals need electrolysis and why it uses so much energy. Aluminium: why cryolite is added and why the carbon anodes wear away.",
+  "higher": "part",
+  "higherParts": [
+   "the half equations."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 50,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.4.3.4",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.3 Electrolysis",
+  "title": "Electrolysis of aqueous solutions",
+  "summary": "In solutions, water also supplies H+ and OH- ions. Predict whether you get hydrogen or the metal, and oxygen or a halogen.",
+  "higher": "part",
+  "higherParts": [
+   "the half equations."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 50,
+  "relatedRefs": [
+   "RP3",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.4.3.5",
+  "kind": "content",
+  "topicRef": "4.4",
+  "section": "4.4.3 Electrolysis",
+  "title": "Representation of reactions at electrodes as half equations",
+  "summary": "Reduction happens at the cathode and oxidation at the anode. Write and balance half equations for both.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 51,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.5.1.1",
+  "kind": "content",
+  "topicRef": "4.5",
+  "section": "4.5.1 Exothermic and endothermic reactions",
+  "title": "Energy transfer during exothermic and endothermic reactions",
+  "summary": "Exothermic reactions warm the surroundings and endothermic ones cool them. Examples, everyday uses such as hand warmers and sports packs, and conservation of energy.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 52,
+  "relatedRefs": [
+   "AT 5",
+   "RP4"
+  ]
+ },
+ {
+  "ref": "4.5.1.2",
+  "kind": "content",
+  "topicRef": "4.5",
+  "section": "4.5.1 Exothermic and endothermic reactions",
+  "title": "Reaction profiles",
+  "summary": "Activation energy is the minimum needed to react. Draw and read energy profiles for exothermic and endothermic reactions.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 53,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.5.1.3",
+  "kind": "content",
+  "topicRef": "4.5",
+  "section": "4.5.1 Exothermic and endothermic reactions",
+  "title": "The energy change of reactions",
+  "summary": "Breaking bonds takes in energy and making bonds gives it out. Calculate the overall energy change from bond energies.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 53,
+  "relatedRefs": [
+   "MS 1a"
+  ]
+ },
+ {
+  "ref": "4.5.2.1",
+  "kind": "content",
+  "topicRef": "4.5",
+  "section": "4.5.2 Chemical cells and fuel cells",
+  "title": "Cells and batteries",
+  "summary": "How two different metals in an electrolyte make a voltage, what batteries are, and why some can be recharged and others cannot. Interpret voltage data.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 54,
+  "relatedRefs": [
+   "AT 6"
+  ]
+ },
+ {
+  "ref": "4.5.2.2",
+  "kind": "content",
+  "topicRef": "4.5",
+  "section": "4.5.2 Chemical cells and fuel cells",
+  "title": "Fuel cells",
+  "summary": "A hydrogen fuel cell turns hydrogen and oxygen into water and gives a voltage. Compare it with rechargeable batteries.",
+  "higher": "part",
+  "higherParts": [
+   "the half equations at each electrode."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 54,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.1.1",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.1 Rate of reaction",
+  "title": "Calculating rates of reactions",
+  "summary": "Calculate mean rate from the amount used or made over time (g/s or cm³/s), draw and read rate graphs, and use tangents.",
+  "higher": "part",
+  "higherParts": [
+   "rates in mol/s, and calculating the gradient of a tangent at a given time."
+  ],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 56,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 1d",
+   "MS 4a",
+   "MS 4b",
+   "MS 4c",
+   "MS 4d",
+   "MS 4e"
+  ]
+ },
+ {
+  "ref": "4.6.1.2",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.1 Rate of reaction",
+  "title": "Factors which affect the rates of chemical reactions",
+  "summary": "Recall how concentration, gas pressure, surface area, temperature and catalysts change the rate.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 57,
+  "relatedRefs": [
+   "RP5"
+  ]
+ },
+ {
+  "ref": "4.6.1.3",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.1 Rate of reaction",
+  "title": "Collision theory and activation energy",
+  "summary": "Particles must collide with enough energy to react. Use collision frequency and energy to explain each factor, including surface area to volume ratio.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 57,
+  "relatedRefs": [
+   "MS 1c",
+   "MS 5c",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.6.1.4",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.1 Rate of reaction",
+  "title": "Catalysts",
+  "summary": "A catalyst speeds up a reaction without being used up, by giving a route with lower activation energy. Enzymes are biological catalysts. Recognise a catalysed energy profile.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 58,
+  "relatedRefs": [
+   "AT 5"
+  ]
+ },
+ {
+  "ref": "4.6.2.1",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "Reversible reactions",
+  "summary": "Some reactions can go both ways, and changing the conditions changes the direction.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 59,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.2.2",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "Energy changes and reversible reactions",
+  "summary": "If one direction gives out energy, the other takes in the same amount.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 59,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.2.3",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "Equilibrium",
+  "summary": "In a closed container, equilibrium is reached when the forward and reverse reactions go at the same rate.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 59,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.6.2.4",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "The effect of changing conditions on equilibrium",
+  "summary": "Le Chatelier's principle: a system at equilibrium shifts to oppose a change in conditions.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 60,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.2.5",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "The effect of changing concentration",
+  "summary": "Predict the shift when a reactant or product is added or removed.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 60,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.2.6",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "The effect of temperature changes on equilibrium",
+  "summary": "Raising the temperature favours the endothermic direction; lowering it favours the exothermic direction.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 61,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.6.2.7",
+  "kind": "content",
+  "topicRef": "4.6",
+  "section": "4.6.2 Reversible reactions and dynamic equilibrium",
+  "title": "The effect of pressure changes on equilibrium",
+  "summary": "Raising the pressure favours the side with fewer gas molecules; lowering it favours the side with more.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 61,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.7.1.1",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.1 Carbon compounds as fuels and feedstock",
+  "title": "Crude oil, hydrocarbons and alkanes",
+  "summary": "Crude oil formed from ancient plankton and is a mixture, mostly of alkanes. General formula CnH2n+2; names, formulae and drawings of methane, ethane, propane and butane.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 62,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.1.2",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.1 Carbon compounds as fuels and feedstock",
+  "title": "Fractional distillation and petrochemicals",
+  "summary": "How fractional distillation separates crude oil by evaporating and condensing, and what the fractions are used for.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 63,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.1.3",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.1 Carbon compounds as fuels and feedstock",
+  "title": "Properties of hydrocarbons",
+  "summary": "How boiling point, viscosity and flammability change with molecule size. Balanced equations for complete combustion.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 63,
+  "relatedRefs": [
+   "WS 1.2",
+   "WS 4.1"
+  ]
+ },
+ {
+  "ref": "4.7.1.4",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.1 Carbon compounds as fuels and feedstock",
+  "title": "Cracking and alkenes",
+  "summary": "Why and how long hydrocarbons are cracked (catalytic and steam). Alkenes turn bromine water from orange to colourless. Balance cracking equations.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 64,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.2.1",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.2 Reactions of alkenes and alcohols",
+  "title": "Structure and formulae of alkenes",
+  "summary": "Alkenes have a C=C double bond, are unsaturated and follow CnH2n. Names and drawings of ethene, propene, butene and pentene.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 65,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.2.2",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.2 Reactions of alkenes and alcohols",
+  "title": "Reactions of alkenes",
+  "summary": "Alkenes burn with a smoky flame, and add hydrogen, water or halogens across the double bond. Conditions and displayed formulae of the products.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 65,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.2.3",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.2 Reactions of alkenes and alcohols",
+  "title": "Alcohols",
+  "summary": "Alcohols contain -OH. How methanol to butanol react with sodium, burn, mix with water and are oxidised; their uses; making ethanol by fermentation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 66,
+  "relatedRefs": [
+   "AT 2",
+   "AT 5",
+   "AT 6"
+  ]
+ },
+ {
+  "ref": "4.7.2.4",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.2 Reactions of alkenes and alcohols",
+  "title": "Carboxylic acids",
+  "summary": "Carboxylic acids contain -COOH. How methanoic to butanoic acid react with carbonates, water and alcohols; the ester ethyl ethanoate.",
+  "higher": "part",
+  "higherParts": [
+   "why they are weak acids, in terms of ionisation and pH."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 67,
+  "relatedRefs": [
+   "AT 2",
+   "AT 5",
+   "AT 6"
+  ]
+ },
+ {
+  "ref": "4.7.3.1",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.3 Synthetic and naturally occurring polymers",
+  "title": "Addition polymerisation",
+  "summary": "Many alkene monomers join to make one long polymer with nothing else produced. Draw the repeating unit from the monomer and the other way round.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 68,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.3.2",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.3 Synthetic and naturally occurring polymers",
+  "title": "Condensation polymerisation",
+  "summary": "Monomers with two functional groups join and lose a small molecule such as water, as when a polyester forms.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 69,
+  "relatedRefs": [
+   "MS 5b",
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.7.3.3",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.3 Synthetic and naturally occurring polymers",
+  "title": "Amino acids",
+  "summary": "Amino acids have two functional groups and join by condensation to make polypeptides and proteins.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 70,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.7.3.4",
+  "kind": "content",
+  "topicRef": "4.7",
+  "section": "4.7.3 Synthetic and naturally occurring polymers",
+  "title": "DNA (deoxyribonucleic acid) and other naturally occurring polymers",
+  "summary": "DNA is a double helix of two chains made from four nucleotides. Know the monomers of DNA, proteins, starch and cellulose.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 70,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.1.1",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.1 Purity, formulations and chromatography",
+  "title": "Pure substances",
+  "summary": "In chemistry, pure means one element or compound only. Use melting and boiling points to tell pure from impure.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 71,
+  "relatedRefs": [
+   "WS 2.2",
+   "WS 4.1"
+  ]
+ },
+ {
+  "ref": "4.8.1.2",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.1 Purity, formulations and chromatography",
+  "title": "Formulations",
+  "summary": "A formulation is a mixture designed as a useful product with measured amounts of each part, such as paint, medicine or alloys.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 71,
+  "relatedRefs": [
+   "WS 1.4",
+   "WS 2.2"
+  ]
+ },
+ {
+  "ref": "4.8.1.3",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.1 Purity, formulations and chromatography",
+  "title": "Chromatography",
+  "summary": "How stationary and mobile phases separate a mixture. Calculate and use Rf values; a pure substance gives one spot in any solvent.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 72,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 1d",
+   "MS 2a",
+   "RP6",
+   "WS 2.2",
+   "WS 3.1",
+   "WS 3.2",
+   "WS 3.3"
+  ]
+ },
+ {
+  "ref": "4.8.2.1",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.2 Identification of common gases",
+  "title": "Test for hydrogen",
+  "summary": "Hydrogen: a burning splint gives a pop.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 72,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.2.2",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.2 Identification of common gases",
+  "title": "Test for oxygen",
+  "summary": "Oxygen: a glowing splint relights.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 73,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.2.3",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.2 Identification of common gases",
+  "title": "Test for carbon dioxide",
+  "summary": "Carbon dioxide: limewater turns cloudy.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 73,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.2.4",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.2 Identification of common gases",
+  "title": "Test for chlorine",
+  "summary": "Chlorine: damp litmus paper is bleached white.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 73,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.3.1",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Flame tests",
+  "summary": "Flame colours: lithium crimson, sodium yellow, potassium lilac, calcium orange-red, copper green. In mixtures one colour can hide another.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 73,
+  "relatedRefs": [
+   "AT 8",
+   "WS 2.2"
+  ]
+ },
+ {
+  "ref": "4.8.3.2",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Metal hydroxides",
+  "summary": "Sodium hydroxide gives coloured or white precipitates with metal ions: copper(II) blue, iron(II) green, iron(III) brown; aluminium, calcium and magnesium white, and only aluminium's dissolves in excess. Write the equations.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 74,
+  "relatedRefs": [
+   "AT 8",
+   "WS 2.2"
+  ]
+ },
+ {
+  "ref": "4.8.3.3",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Carbonates",
+  "summary": "Carbonates fizz with dilute acid, giving carbon dioxide that turns limewater cloudy.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 74,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.3.4",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Halides",
+  "summary": "Silver nitrate with dilute nitric acid: chloride white, bromide cream, iodide yellow.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 74,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.3.5",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Sulfates",
+  "summary": "Barium chloride with dilute hydrochloric acid gives a white precipitate with sulfates.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 74,
+  "relatedRefs": [
+   "RP7"
+  ]
+ },
+ {
+  "ref": "4.8.3.6",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Instrumental methods",
+  "summary": "Machine-based methods are accurate, sensitive and fast compared with chemical tests.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 75,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.8.3.7",
+  "kind": "content",
+  "topicRef": "4.8",
+  "section": "4.8.3 Identification of ions by chemical and spectroscopic means",
+  "title": "Flame emission spectroscopy",
+  "summary": "Flame emission spectroscopy gives a line spectrum that identifies metal ions and measures their concentration. Match a result to reference spectra.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 75,
+  "relatedRefs": [
+   "AT 8",
+   "MS 4a",
+   "WS 3.6"
+  ]
+ },
+ {
+  "ref": "4.9.1.1",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.1 The composition and evolution of the Earth's atmosphere",
+  "title": "The proportions of different gases in the atmosphere",
+  "summary": "Today's air is about 80% nitrogen and 20% oxygen, with small amounts of other gases, and has been similar for 200 million years.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 76,
+  "relatedRefs": [
+   "MS 1c"
+  ]
+ },
+ {
+  "ref": "4.9.1.2",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.1 The composition and evolution of the Earth's atmosphere",
+  "title": "The Earth's early atmosphere",
+  "summary": "One theory: volcanoes released carbon dioxide, water vapour and nitrogen, and the oceans then formed and dissolved carbon dioxide. Why the evidence is limited, and how to weigh up theories.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 76,
+  "relatedRefs": [
+   "WS 1.1",
+   "WS 1.2",
+   "WS 1.3",
+   "WS 3.5",
+   "WS 3.6",
+   "WS 4.1"
+  ]
+ },
+ {
+  "ref": "4.9.1.3",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.1 The composition and evolution of the Earth's atmosphere",
+  "title": "How oxygen increased",
+  "summary": "Algae, then plants, released oxygen by photosynthesis from about 2.7 billion years ago, which let animals evolve.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 77,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.9.1.4",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.1 The composition and evolution of the Earth's atmosphere",
+  "title": "How carbon dioxide decreased",
+  "summary": "Photosynthesis, sedimentary rocks and fossil fuels locked away carbon. How limestone, coal, crude oil and natural gas formed.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 77,
+  "relatedRefs": [
+   "WS 1.2",
+   "WS 4.1"
+  ]
+ },
+ {
+  "ref": "4.9.2.1",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.2 Carbon dioxide and methane as greenhouse gases",
+  "title": "Greenhouse gases",
+  "summary": "Water vapour, carbon dioxide and methane keep Earth warm. Explain the greenhouse effect using short and long wavelength radiation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 77,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.9.2.2",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.2 Carbon dioxide and methane as greenhouse gases",
+  "title": "Human activities which contribute to an increase in greenhouse gases in the atmosphere",
+  "summary": "Two human sources each of carbon dioxide and methane. How to judge evidence on climate change, why models are uncertain, and why peer review matters.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 78,
+  "relatedRefs": [
+   "WS 1.2",
+   "WS 1.3",
+   "WS 1.6"
+  ]
+ },
+ {
+  "ref": "4.9.2.3",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.2 Carbon dioxide and methane as greenhouse gases",
+  "title": "Global climate change",
+  "summary": "Describe four possible effects of climate change and discuss their scale, risk and impact on the environment.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 78,
+  "relatedRefs": [
+   "WS 1.5"
+  ]
+ },
+ {
+  "ref": "4.9.2.4",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.2 Carbon dioxide and methane as greenhouse gases",
+  "title": "The carbon footprint and its reduction",
+  "summary": "The total greenhouse gases from a product, service or event over its whole life; ways to cut it, and why that can be hard.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 79,
+  "relatedRefs": [
+   "WS 1.3"
+  ]
+ },
+ {
+  "ref": "4.9.3.1",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.3 Common atmospheric pollutants and their sources",
+  "title": "Atmospheric pollutants from fuels",
+  "summary": "How burning fuels makes carbon monoxide, soot, sulfur dioxide and nitrogen oxides. Predict the products from the fuel and the conditions.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 79,
+  "relatedRefs": [
+   "WS 1.2"
+  ]
+ },
+ {
+  "ref": "4.9.3.2",
+  "kind": "content",
+  "topicRef": "4.9",
+  "section": "4.9.3 Common atmospheric pollutants and their sources",
+  "title": "Properties and effects of atmospheric pollutants",
+  "summary": "What each pollutant does: carbon monoxide is toxic and hard to notice, sulfur dioxide and nitrogen oxides cause breathing problems and acid rain, particulates cause global dimming and harm health.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 80,
+  "relatedRefs": [
+   "WS 1.4"
+  ]
+ },
+ {
+  "ref": "4.10.1.1",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.1 Using the Earth's resources and obtaining potable water",
+  "title": "Using the Earth's resources and sustainable development",
+  "summary": "Finite and renewable resources, natural products replaced by synthetic ones, and what sustainable development means. Read resource data from charts and tables.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 81,
+  "relatedRefs": [
+   "MS 2c",
+   "MS 2h",
+   "MS 4a",
+   "WS 3.2"
+  ]
+ },
+ {
+  "ref": "4.10.1.2",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.1 Using the Earth's resources and obtaining potable water",
+  "title": "Potable water",
+  "summary": "Potable water is safe to drink but not chemically pure. How fresh water is filtered and sterilised, and how sea water is desalinated.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 82,
+  "relatedRefs": [
+   "RP8"
+  ]
+ },
+ {
+  "ref": "4.10.1.3",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.1 Using the Earth's resources and obtaining potable water",
+  "title": "Waste water treatment",
+  "summary": "The stages of sewage treatment, and how easy it is to get drinking water from waste, ground or salt water.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 83,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.10.1.4",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.1 Using the Earth's resources and obtaining potable water",
+  "title": "Alternative methods of extracting metals",
+  "summary": "Getting copper from low-grade ores with plants (phytomining) or bacteria (bioleaching), then displacement or electrolysis. Weigh up the pros and cons.",
+  "higher": "all",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 83,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.10.2.1",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.2 Life cycle assessment and recycling",
+  "title": "Life cycle assessment",
+  "summary": "Judge a product's environmental impact from raw materials to disposal. Compare paper and plastic bags, and explain why such assessments are not fully objective.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 84,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "MS 1d",
+   "MS 2a",
+   "MS 4a",
+   "WS 1.3",
+   "WS 1.4",
+   "WS 1.5"
+  ]
+ },
+ {
+  "ref": "4.10.2.2",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.2 Life cycle assessment and recycling",
+  "title": "Ways of reducing the use of resources",
+  "summary": "How reducing, reusing and recycling glass, metals and other materials saves resources and energy.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 85,
+  "relatedRefs": []
+ },
+ {
+  "ref": "4.10.3.1",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.3 Using materials",
+  "title": "Corrosion and its prevention",
+  "summary": "Rusting needs both air and water. Barriers such as paint or grease, aluminium's oxide layer, and sacrificial protection with zinc. Experiments that show what rusting needs.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 85,
+  "relatedRefs": [
+   "WS 2.2",
+   "WS 2.7",
+   "WS 3.5"
+  ]
+ },
+ {
+  "ref": "4.10.3.2",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.3 Using materials",
+  "title": "Alloys as useful materials",
+  "summary": "What bronze, brass, gold alloys, steels and aluminium alloys are made of and used for. Carats and percentages of gold.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 86,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c"
+  ]
+ },
+ {
+  "ref": "4.10.3.3",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.3 Using materials",
+  "title": "Ceramics, polymers and composites",
+  "summary": "Glass, clay ceramics, polymers and composites: how they are made, how structure affects properties, thermosoftening against thermosetting, and choosing a material for a job.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 87,
+  "relatedRefs": [
+   "WS 1.4",
+   "WS 3.5",
+   "WS 3.8"
+  ]
+ },
+ {
+  "ref": "4.10.4.1",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.4 The Haber process and the use of NPK fertilisers",
+  "title": "The Haber process",
+  "summary": "Making ammonia from nitrogen and hydrogen with an iron catalyst at about 450 °C and 200 atmospheres. Where the gases come from, and why leftovers are recycled.",
+  "higher": "part",
+  "higherParts": [
+   "using equilibrium and rate graphs to explain the compromise conditions and costs."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 88,
+  "relatedRefs": [
+   "MS 1a",
+   "MS 1c",
+   "WS 3.5",
+   "WS 3.8"
+  ]
+ },
+ {
+  "ref": "4.10.4.2",
+  "kind": "content",
+  "topicRef": "4.10",
+  "section": "4.10.4 The Haber process and the use of NPK fertilisers",
+  "title": "Production and uses of NPK fertilisers",
+  "summary": "NPK fertilisers supply nitrogen, phosphorus and potassium. Where the raw materials come from, the salts made from phosphate rock, and industrial against laboratory production.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 89,
+  "relatedRefs": [
+   "AT 4"
+  ]
+ },
+ {
+  "ref": "4.11",
+  "kind": "key-ideas",
+  "topicRef": null,
+  "section": null,
+  "title": "Key ideas",
+  "summary": "The big ideas behind every topic: atoms, periodic patterns, bonding, structure, rates, the three kinds of reaction, and conservation of energy. AQA tests these across both papers.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 89,
+  "relatedRefs": []
+ },
+ {
+  "ref": "RP1",
+  "kind": "practical",
+  "topicRef": "4.4",
+  "section": null,
+  "title": "Required practical 1",
+  "summary": "Make pure, dry crystals of a soluble salt from an insoluble oxide or carbonate.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 103,
+  "relatedRefs": [
+   "4.4.2.3"
+  ]
+ },
+ {
+  "ref": "RP2",
+  "kind": "practical",
+  "topicRef": "4.4",
+  "section": null,
+  "title": "Required practical 2",
+  "summary": "Use titration to find the volumes of a strong acid and a strong alkali that react exactly.",
+  "higher": "part",
+  "higherParts": [
+   "working out the unknown concentration in mol/dm³ and g/dm³."
+  ],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 103,
+  "relatedRefs": [
+   "4.4.2.5"
+  ]
+ },
+ {
+  "ref": "RP3",
+  "kind": "practical",
+  "topicRef": "4.4",
+  "section": null,
+  "title": "Required practical 3",
+  "summary": "Electrolyse solutions with inert electrodes, after predicting what will form.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 104,
+  "relatedRefs": [
+   "4.4.3.4"
+  ]
+ },
+ {
+  "ref": "RP4",
+  "kind": "practical",
+  "topicRef": "4.5",
+  "section": null,
+  "title": "Required practical 4",
+  "summary": "Investigate what affects the temperature change when solutions react.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 105,
+  "relatedRefs": [
+   "4.5.1.1"
+  ]
+ },
+ {
+  "ref": "RP5",
+  "kind": "practical",
+  "topicRef": "4.6",
+  "section": null,
+  "title": "Required practical 5",
+  "summary": "Investigate how concentration affects rate, by collecting gas and by timing a colour or cloudiness change.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 105,
+  "relatedRefs": [
+   "4.6.1.2"
+  ]
+ },
+ {
+  "ref": "RP6",
+  "kind": "practical",
+  "topicRef": "4.8",
+  "section": null,
+  "title": "Required practical 6",
+  "summary": "Use paper chromatography to separate coloured substances and calculate Rf values.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 106,
+  "relatedRefs": [
+   "4.8.1.3"
+  ]
+ },
+ {
+  "ref": "RP7",
+  "kind": "practical",
+  "topicRef": "4.8",
+  "section": null,
+  "title": "Required practical 7",
+  "summary": "Use flame tests and chemical tests to identify the ions in unknown compounds.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 107,
+  "relatedRefs": [
+   "4.8.3.5"
+  ]
+ },
+ {
+  "ref": "RP8",
+  "kind": "practical",
+  "topicRef": "4.10",
+  "section": null,
+  "title": "Required practical 8",
+  "summary": "Test water samples for pH and dissolved solids, and purify water by distillation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 107,
+  "relatedRefs": [
+   "4.10.1.2"
+  ]
+ },
+ {
+  "ref": "WS 1.1",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.1",
+  "summary": "Explain how and why scientific ideas change when new evidence appears.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 11,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 1.2",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.2",
+  "summary": "Use models such as diagrams, 3D models and equations to explain and predict, and know their limits.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 11,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 1.3",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.3",
+  "summary": "Know what science can and cannot settle, and discuss ethical questions.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 12,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 1.4",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.4",
+  "summary": "Explain uses of science and judge their personal, social, economic and environmental effects.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 12,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 1.5",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.5",
+  "summary": "Weigh up risks in the lab and in life, and why people's sense of risk can differ from the data.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 12,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 1.6",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 1.6",
+  "summary": "Know why results are peer reviewed and why media reports may mislead.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 12,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.1",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.1",
+  "summary": "Turn a scientific idea into a hypothesis you can test.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 12,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.2",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.2",
+  "summary": "Plan an experiment, including independent, dependent and control variables.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.3",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.3",
+  "summary": "Choose suitable equipment and techniques, and say why.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.4",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.4",
+  "summary": "Work accurately and safely: name the hazards and how to reduce them.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.5",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.5",
+  "summary": "Take samples that fairly represent the whole.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.6",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.6",
+  "summary": "Read scales and record measurements properly.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 2.7",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 2.7",
+  "summary": "Judge a method and suggest improvements.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 13,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.1",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.1",
+  "summary": "Present data in suitable tables, charts and graphs.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.2",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.2",
+  "summary": "Turn data from one form into another, such as graph to numbers.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.3",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.3",
+  "summary": "Do the maths on results: means, ranges, gradients and significant figures.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.4",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.4",
+  "summary": "Show the spread of results and estimate uncertainty.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.5",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.5",
+  "summary": "Spot patterns and draw conclusions from data.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.6",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.6",
+  "summary": "Say how well the data supports a hypothesis.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 14,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.7",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.7",
+  "summary": "Judge accuracy, precision, repeatability and reproducibility, and spot random and systematic errors.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 15,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 3.8",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 3.8",
+  "summary": "Explain an investigation and its conclusions clearly.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 15,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.1",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.1",
+  "summary": "Use scientific words correctly.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.2",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.2",
+  "summary": "Know why quantities matter and how they are measured.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.3",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.3",
+  "summary": "Use standard scientific units and chemical names.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.4",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.4",
+  "summary": "Use prefixes and powers of ten, from nano to tera.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.5",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.5",
+  "summary": "Convert between units.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "WS 4.6",
+  "kind": "working-scientifically",
+  "topicRef": null,
+  "section": null,
+  "title": "WS 4.6",
+  "summary": "Give answers to a sensible number of significant figures.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 16,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 1a",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 1a",
+  "summary": "Work with decimals.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 1b",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 1b",
+  "summary": "Work with standard form.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 1c",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 1c",
+  "summary": "Use ratios, fractions and percentages.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 1d",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 1d",
+  "summary": "Estimate the answer to a simple calculation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 2a",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 2a",
+  "summary": "Use the right number of significant figures.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 2b",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 2b",
+  "summary": "Calculate a mean.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 2c",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 2c",
+  "summary": "Draw and read frequency tables, bar charts and histograms.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 2h",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 2h",
+  "summary": "Compare sizes using powers of ten.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 3a",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 3a",
+  "summary": "Use the symbols =, <, <<, >>, >, ∝ and ~.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 3b",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 3b",
+  "summary": "Rearrange an equation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 3c",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 3c",
+  "summary": "Put numbers and units into an equation.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 4a",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 4a",
+  "summary": "Move between graphs and numbers.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 4b",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 4b",
+  "summary": "Know that y = mx + c is a straight line.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 4c",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 4c",
+  "summary": "Plot a graph of two variables.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 4d",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 4d",
+  "summary": "Find the gradient and intercept of a straight line.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 4e",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 4e",
+  "summary": "Draw a tangent to a curve and use its gradient as a rate.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 5b",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 5b",
+  "summary": "Picture and draw shapes in 2D and 3D.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "MS 5c",
+  "kind": "maths",
+  "topicRef": null,
+  "section": null,
+  "title": "MS 5c",
+  "summary": "Calculate areas, and the surface area and volume of cubes.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 99,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 1",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 1",
+  "summary": "Measure mass, time, temperature and volume accurately.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 2",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 2",
+  "summary": "Heat things safely with a Bunsen burner, water bath or electric heater.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 3",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 3",
+  "summary": "Carry out and follow reactions, including measuring pH.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 4",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 4",
+  "summary": "Purify and separate mixtures: evaporating, filtering, crystallising, chromatography and distilling.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 5",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 5",
+  "summary": "Observe reactions, including temperature change and rate.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 6",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 6",
+  "summary": "Handle and mix gases, liquids and solids safely.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 7",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 7",
+  "summary": "Set up electrochemical cells.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "none",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ },
+ {
+  "ref": "AT 8",
+  "kind": "apparatus",
+  "topicRef": null,
+  "section": null,
+  "title": "AT 8",
+  "summary": "Identify unknowns with gas, flame and precipitate tests, and find concentrations of strong acids and alkalis.",
+  "higher": "none",
+  "higherParts": [],
+  "separateOnly": "all",
+  "separateParts": [],
+  "page": 102,
+  "relatedRefs": []
+ }
+]

@@ -1,0 +1,203 @@
+# Plain-English descriptions, written for this app. Not AQA's wording.
+# REF | what it means | HT: the part that is Higher only (only for points flagged "part")
+
+4.1.1.1 | What atoms, elements and compounds are; chemical symbols and formulae; naming compounds; writing word equations and balanced symbol equations. | HT: writing balanced half equations and ionic equations.
+4.1.1.2 | A mixture is not chemically joined, so physical methods can separate it: filtration, crystallisation, simple and fractional distillation, chromatography. Choose the right one for a given mixture.
+4.1.1.3 | How ideas about the atom changed: solid sphere, plum pudding, nuclear model, Bohr's energy levels, protons, then Chadwick's neutrons, and which evidence caused each change. Compare the plum pudding and nuclear models.
+4.1.1.4 | Charges of protons, neutrons and electrons; why an atom is neutral overall; atomic number is the number of protons.
+4.1.1.5 | How tiny atoms and nuclei are, including standard form and nanometres; relative masses of the particles; mass number; isotopes; working out protons, neutrons and electrons in atoms and ions.
+4.1.1.6 | Relative atomic mass is an average weighted by how common each isotope is. Calculate it from percentage abundances.
+4.1.1.7 | How electrons fill shells (energy levels) for the first 20 elements, shown as numbers such as 2,8,1 or as a diagram.
+4.1.2.1 | The table is in atomic number order. Elements in one group have the same number of outer electrons, so they react alike. Predict reactions from an element's position.
+4.1.2.2 | Early tables used atomic weight and had faults. Mendeleev left gaps and swapped some elements; later discoveries and isotopes showed why he was right.
+4.1.2.3 | Metals form positive ions and sit to the left and bottom; non-metals do not and sit to the right and top. Compare their properties and link them to electron arrangement.
+4.1.2.4 | Noble gases are unreactive because their outer shells are full. Boiling point rises down the group.
+4.1.2.5 | Alkali metals have one outer electron. How lithium, sodium and potassium react with oxygen, chlorine and water, and why reactivity rises down the group.
+4.1.2.6 | Halogens have seven outer electrons and exist as pairs of atoms. Reactivity falls and melting and boiling points rise down the group. A more reactive halogen displaces a less reactive one.
+4.1.3.1 | Compare transition metals (Cr, Mn, Fe, Co, Ni, Cu) with Group 1 for melting point, density, strength, hardness and reactivity.
+4.1.3.2 | Transition elements form ions with different charges, make coloured compounds and work as catalysts, with examples.
+
+4.2.1.1 | The three strong bonds: ionic (oppositely charged ions), covalent (shared pairs of electrons) and metallic (shared delocalised electrons), and which kinds of element form each.
+4.2.1.2 | Metals lose outer electrons and non-metals gain them, making ions with noble gas arrangements. Draw dot and cross diagrams and work out ion charges for Groups 1, 2, 6 and 7.
+4.2.1.3 | An ionic compound is a giant lattice held by attraction in all directions. Read different types of diagram, know their limitations, and find the empirical formula from one.
+4.2.1.4 | Sharing electron pairs makes strong covalent bonds in small molecules, polymers and giant structures. Draw dot and cross diagrams for H2, Cl2, O2, N2, HCl, H2O, NH3 and CH4, and find molecular formulae from models.
+4.2.1.5 | Metals are giant regular structures of atoms whose outer electrons are delocalised, which gives strong metallic bonds.
+4.2.2.1 | Solids, liquids and gases in the particle model; energy and forces when state changes; predict the state at a given temperature. | HT: limitations of the model (no forces shown, all particles drawn as solid spheres).
+4.2.2.2 | Use (s), (l), (g) and (aq) correctly in equations.
+4.2.2.3 | Why ionic compounds have high melting and boiling points, and why they conduct when molten or dissolved but not when solid.
+4.2.2.4 | Why small-molecule substances melt and boil at low temperatures: weak forces between molecules are overcome, not covalent bonds. Bigger molecules have stronger forces. Why they do not conduct.
+4.2.2.5 | Polymers are very large covalent molecules with fairly strong forces between them, so they are solid at room temperature. Recognise them from diagrams.
+4.2.2.6 | Diamond, graphite and silicon dioxide have very high melting points because many strong covalent bonds must be broken. Recognise giant covalent structures from diagrams.
+4.2.2.7 | Why metals have high melting points and can be bent, and why alloys are harder: different-sized atoms distort the layers.
+4.2.2.8 | Delocalised electrons carry charge and energy, so metals conduct electricity and heat.
+4.2.3.1 | Each carbon atom in diamond has four covalent bonds, which explains why it is hard, has a very high melting point and does not conduct.
+4.2.3.2 | Each carbon atom in graphite has three bonds in layers of hexagons, with one delocalised electron. This explains why it is slippery and conducts.
+4.2.3.3 | Graphene is one layer of graphite. Fullerenes, including C60 and carbon nanotubes, are hollow. Their structures, properties and uses.
+4.2.4.1 | Nanoparticles are 1 to 100 nm across. Compare them with atoms, fine particles and coarse particles, and calculate surface area to volume ratios to explain their unusual properties.
+4.2.4.2 | Uses of nanoparticles, such as medicine, electronics, sun cream and catalysts, weighed against possible risks.
+
+4.3.1.1 | Atoms are not made or lost in a reaction, so total mass stays the same and equations must balance. What the big and small numbers in an equation mean.
+4.3.1.2 | Add relative atomic masses to get relative formula mass (Mr). Totals match on both sides of a balanced equation. Calculate percentage by mass.
+4.3.1.3 | Why mass can seem to rise or fall when a gas is taken in or escapes, explained with the equation and particles.
+4.3.1.4 | Every measurement has some uncertainty. Show the spread of results and estimate uncertainty from the range about the mean.
+4.3.2.1 | The mole, the Avogadro constant (6.02 x 10^23), and converting between mass and moles using Mr.
+4.3.2.2 | Use a balanced equation as a recipe in moles to calculate masses of reactants or products.
+4.3.2.3 | Turn masses into moles, then into a whole-number ratio, to find the balancing numbers.
+4.3.2.4 | The reactant that runs out first limits how much product forms. Explain and work out its effect in moles or grams.
+4.3.2.5 | Concentration in g/dm3, and finding the mass of solute in a given volume. | HT: explaining how concentration depends on both the mass of solute and the volume of solution.
+4.3.3.1 | Why you rarely get all the product you expect, and how to calculate percentage yield. | HT: calculating the theoretical mass of product from a balanced equation.
+4.3.3.2 | Atom economy shows how much of the starting material ends up as useful product. Calculate it from a balanced equation. | HT: choosing a reaction route using atom economy, yield, rate, equilibrium and by-products.
+4.3.4 | Concentration in mol/dm3: moles or mass of solute in a volume, and finding an unknown concentration from reacting volumes.
+4.3.5 | One mole of any gas takes up 24 dm3 at room temperature and pressure. Calculate gas volumes from masses and from balanced equations.
+
+4.4.1.1 | Metals gain oxygen to form oxides, which is oxidation. Reduction is losing oxygen.
+4.4.1.2 | The order of potassium, sodium, lithium, calcium, magnesium, zinc, iron and copper, based on how they react with water and dilute acid; link to forming positive ions; displacement.
+4.4.1.3 | Very unreactive metals are found as the metal. Metals below carbon are extracted by heating the oxide with carbon. Say what is oxidised and what is reduced.
+4.4.1.4 | Oxidation is losing electrons and reduction is gaining them. Write ionic equations for displacement and spot what is oxidised and reduced.
+4.4.2.1 | Magnesium, zinc and iron react with hydrochloric and sulfuric acid to make a salt and hydrogen. | HT: explaining these as redox reactions by electron transfer.
+4.4.2.2 | Acids react with alkalis and bases to give a salt and water, and with carbonates to give carbon dioxide too. Name the salt and work out its formula from its ions.
+4.4.2.3 | How to make a pure, dry soluble salt: react an acid with excess insoluble solid, filter, then crystallise.
+4.4.2.4 | Acids give H+ ions and alkalis give OH- ions. The 0 to 14 pH scale, how to measure it, and neutralisation as H+ and OH- making water.
+4.4.2.5 | How to carry out a titration with a strong acid and a strong alkali to find accurate reacting volumes. | HT: calculating concentrations from titration results in mol/dm3 and g/dm3.
+4.4.2.6 | Strong acids ionise completely and weak acids only partly, which is different from concentrated and dilute. Each drop of 1 in pH means ten times more H+ ions.
+4.4.3.1 | Molten or dissolved ionic compounds conduct because their ions can move. Positive ions go to the cathode and negative ions to the anode, where they become elements. | HT: half equations for the electrodes, throughout 4.4.3.
+4.4.3.2 | Predict the products when a simple molten ionic compound is electrolysed: metal at the cathode, non-metal at the anode. | HT: the half equations.
+4.4.3.3 | Why reactive metals need electrolysis and why it uses so much energy. Aluminium: why cryolite is added and why the carbon anodes wear away. | HT: the half equations.
+4.4.3.4 | In solutions, water also supplies H+ and OH- ions. Predict whether you get hydrogen or the metal, and oxygen or a halogen. | HT: the half equations.
+4.4.3.5 | Reduction happens at the cathode and oxidation at the anode. Write and balance half equations for both.
+
+4.5.1.1 | Exothermic reactions warm the surroundings and endothermic ones cool them. Examples, everyday uses such as hand warmers and sports packs, and conservation of energy.
+4.5.1.2 | Activation energy is the minimum needed to react. Draw and read energy profiles for exothermic and endothermic reactions.
+4.5.1.3 | Breaking bonds takes in energy and making bonds gives it out. Calculate the overall energy change from bond energies.
+4.5.2.1 | How two different metals in an electrolyte make a voltage, what batteries are, and why some can be recharged and others cannot. Interpret voltage data.
+4.5.2.2 | A hydrogen fuel cell turns hydrogen and oxygen into water and gives a voltage. Compare it with rechargeable batteries. | HT: the half equations at each electrode.
+
+4.6.1.1 | Calculate mean rate from the amount used or made over time (g/s or cm3/s), draw and read rate graphs, and use tangents. | HT: rates in mol/s, and calculating the gradient of a tangent at a given time.
+4.6.1.2 | Recall how concentration, gas pressure, surface area, temperature and catalysts change the rate.
+4.6.1.3 | Particles must collide with enough energy to react. Use collision frequency and energy to explain each factor, including surface area to volume ratio.
+4.6.1.4 | A catalyst speeds up a reaction without being used up, by giving a route with lower activation energy. Enzymes are biological catalysts. Recognise a catalysed energy profile.
+4.6.2.1 | Some reactions can go both ways, and changing the conditions changes the direction.
+4.6.2.2 | If one direction gives out energy, the other takes in the same amount.
+4.6.2.3 | In a closed container, equilibrium is reached when the forward and reverse reactions go at the same rate.
+4.6.2.4 | Le Chatelier's principle: a system at equilibrium shifts to oppose a change in conditions.
+4.6.2.5 | Predict the shift when a reactant or product is added or removed.
+4.6.2.6 | Raising the temperature favours the endothermic direction; lowering it favours the exothermic direction.
+4.6.2.7 | Raising the pressure favours the side with fewer gas molecules; lowering it favours the side with more.
+
+4.7.1.1 | Crude oil formed from ancient plankton and is a mixture, mostly of alkanes. General formula CnH2n+2; names, formulae and drawings of methane, ethane, propane and butane.
+4.7.1.2 | How fractional distillation separates crude oil by evaporating and condensing, and what the fractions are used for.
+4.7.1.3 | How boiling point, viscosity and flammability change with molecule size. Balanced equations for complete combustion.
+4.7.1.4 | Why and how long hydrocarbons are cracked (catalytic and steam). Alkenes turn bromine water from orange to colourless. Balance cracking equations.
+4.7.2.1 | Alkenes have a C=C double bond, are unsaturated and follow CnH2n. Names and drawings of ethene, propene, butene and pentene.
+4.7.2.2 | Alkenes burn with a smoky flame, and add hydrogen, water or halogens across the double bond. Conditions and displayed formulae of the products.
+4.7.2.3 | Alcohols contain -OH. How methanol to butanol react with sodium, burn, mix with water and are oxidised; their uses; making ethanol by fermentation.
+4.7.2.4 | Carboxylic acids contain -COOH. How methanoic to butanoic acid react with carbonates, water and alcohols; the ester ethyl ethanoate. | HT: why they are weak acids, in terms of ionisation and pH.
+4.7.3.1 | Many alkene monomers join to make one long polymer with nothing else produced. Draw the repeating unit from the monomer and the other way round.
+4.7.3.2 | Monomers with two functional groups join and lose a small molecule such as water, as when a polyester forms.
+4.7.3.3 | Amino acids have two functional groups and join by condensation to make polypeptides and proteins.
+4.7.3.4 | DNA is a double helix of two chains made from four nucleotides. Know the monomers of DNA, proteins, starch and cellulose.
+
+4.8.1.1 | In chemistry, pure means one element or compound only. Use melting and boiling points to tell pure from impure.
+4.8.1.2 | A formulation is a mixture designed as a useful product with measured amounts of each part, such as paint, medicine or alloys.
+4.8.1.3 | How stationary and mobile phases separate a mixture. Calculate and use Rf values; a pure substance gives one spot in any solvent.
+4.8.2.1 | Hydrogen: a burning splint gives a pop.
+4.8.2.2 | Oxygen: a glowing splint relights.
+4.8.2.3 | Carbon dioxide: limewater turns cloudy.
+4.8.2.4 | Chlorine: damp litmus paper is bleached white.
+4.8.3.1 | Flame colours: lithium crimson, sodium yellow, potassium lilac, calcium orange-red, copper green. In mixtures one colour can hide another.
+4.8.3.2 | Sodium hydroxide gives coloured or white precipitates with metal ions: copper(II) blue, iron(II) green, iron(III) brown; aluminium, calcium and magnesium white, and only aluminium's dissolves in excess. Write the equations.
+4.8.3.3 | Carbonates fizz with dilute acid, giving carbon dioxide that turns limewater cloudy.
+4.8.3.4 | Silver nitrate with dilute nitric acid: chloride white, bromide cream, iodide yellow.
+4.8.3.5 | Barium chloride with dilute hydrochloric acid gives a white precipitate with sulfates.
+4.8.3.6 | Machine-based methods are accurate, sensitive and fast compared with chemical tests.
+4.8.3.7 | Flame emission spectroscopy gives a line spectrum that identifies metal ions and measures their concentration. Match a result to reference spectra.
+
+4.9.1.1 | Today's air is about 80% nitrogen and 20% oxygen, with small amounts of other gases, and has been similar for 200 million years.
+4.9.1.2 | One theory: volcanoes released carbon dioxide, water vapour and nitrogen, and the oceans then formed and dissolved carbon dioxide. Why the evidence is limited, and how to weigh up theories.
+4.9.1.3 | Algae, then plants, released oxygen by photosynthesis from about 2.7 billion years ago, which let animals evolve.
+4.9.1.4 | Photosynthesis, sedimentary rocks and fossil fuels locked away carbon. How limestone, coal, crude oil and natural gas formed.
+4.9.2.1 | Water vapour, carbon dioxide and methane keep Earth warm. Explain the greenhouse effect using short and long wavelength radiation.
+4.9.2.2 | Two human sources each of carbon dioxide and methane. How to judge evidence on climate change, why models are uncertain, and why peer review matters.
+4.9.2.3 | Describe four possible effects of climate change and discuss their scale, risk and impact on the environment.
+4.9.2.4 | The total greenhouse gases from a product, service or event over its whole life; ways to cut it, and why that can be hard.
+4.9.3.1 | How burning fuels makes carbon monoxide, soot, sulfur dioxide and nitrogen oxides. Predict the products from the fuel and the conditions.
+4.9.3.2 | What each pollutant does: carbon monoxide is toxic and hard to notice, sulfur dioxide and nitrogen oxides cause breathing problems and acid rain, particulates cause global dimming and harm health.
+
+4.10.1.1 | Finite and renewable resources, natural products replaced by synthetic ones, and what sustainable development means. Read resource data from charts and tables.
+4.10.1.2 | Potable water is safe to drink but not chemically pure. How fresh water is filtered and sterilised, and how sea water is desalinated.
+4.10.1.3 | The stages of sewage treatment, and how easy it is to get drinking water from waste, ground or salt water.
+4.10.1.4 | Getting copper from low-grade ores with plants (phytomining) or bacteria (bioleaching), then displacement or electrolysis. Weigh up the pros and cons.
+4.10.2.1 | Judge a product's environmental impact from raw materials to disposal. Compare paper and plastic bags, and explain why such assessments are not fully objective.
+4.10.2.2 | How reducing, reusing and recycling glass, metals and other materials saves resources and energy.
+4.10.3.1 | Rusting needs both air and water. Barriers such as paint or grease, aluminium's oxide layer, and sacrificial protection with zinc. Experiments that show what rusting needs.
+4.10.3.2 | What bronze, brass, gold alloys, steels and aluminium alloys are made of and used for. Carats and percentages of gold.
+4.10.3.3 | Glass, clay ceramics, polymers and composites: how they are made, how structure affects properties, thermosoftening against thermosetting, and choosing a material for a job.
+4.10.4.1 | Making ammonia from nitrogen and hydrogen with an iron catalyst at about 450 °C and 200 atmospheres. Where the gases come from, and why leftovers are recycled. | HT: using equilibrium and rate graphs to explain the compromise conditions and costs.
+4.10.4.2 | NPK fertilisers supply nitrogen, phosphorus and potassium. Where the raw materials come from, the salts made from phosphate rock, and industrial against laboratory production.
+
+4.11 | The big ideas behind every topic: atoms, periodic patterns, bonding, structure, rates, the three kinds of reaction, and conservation of energy. AQA tests these across both papers.
+
+RP1 | Make pure, dry crystals of a soluble salt from an insoluble oxide or carbonate.
+RP2 | Use titration to find the volumes of a strong acid and a strong alkali that react exactly. | HT: working out the unknown concentration in mol/dm3 and g/dm3.
+RP3 | Electrolyse solutions with inert electrodes, after predicting what will form.
+RP4 | Investigate what affects the temperature change when solutions react.
+RP5 | Investigate how concentration affects rate, by collecting gas and by timing a colour or cloudiness change.
+RP6 | Use paper chromatography to separate coloured substances and calculate Rf values.
+RP7 | Use flame tests and chemical tests to identify the ions in unknown compounds.
+RP8 | Test water samples for pH and dissolved solids, and purify water by distillation.
+
+WS 1.1 | Explain how and why scientific ideas change when new evidence appears.
+WS 1.2 | Use models such as diagrams, 3D models and equations to explain and predict, and know their limits.
+WS 1.3 | Know what science can and cannot settle, and discuss ethical questions.
+WS 1.4 | Explain uses of science and judge their personal, social, economic and environmental effects.
+WS 1.5 | Weigh up risks in the lab and in life, and why people's sense of risk can differ from the data.
+WS 1.6 | Know why results are peer reviewed and why media reports may mislead.
+WS 2.1 | Turn a scientific idea into a hypothesis you can test.
+WS 2.2 | Plan an experiment, including independent, dependent and control variables.
+WS 2.3 | Choose suitable equipment and techniques, and say why.
+WS 2.4 | Work accurately and safely: name the hazards and how to reduce them.
+WS 2.5 | Take samples that fairly represent the whole.
+WS 2.6 | Read scales and record measurements properly.
+WS 2.7 | Judge a method and suggest improvements.
+WS 3.1 | Present data in suitable tables, charts and graphs.
+WS 3.2 | Turn data from one form into another, such as graph to numbers.
+WS 3.3 | Do the maths on results: means, ranges, gradients and significant figures.
+WS 3.4 | Show the spread of results and estimate uncertainty.
+WS 3.5 | Spot patterns and draw conclusions from data.
+WS 3.6 | Say how well the data supports a hypothesis.
+WS 3.7 | Judge accuracy, precision, repeatability and reproducibility, and spot random and systematic errors.
+WS 3.8 | Explain an investigation and its conclusions clearly.
+WS 4.1 | Use scientific words correctly.
+WS 4.2 | Know why quantities matter and how they are measured.
+WS 4.3 | Use standard scientific units and chemical names.
+WS 4.4 | Use prefixes and powers of ten, from nano to tera.
+WS 4.5 | Convert between units.
+WS 4.6 | Give answers to a sensible number of significant figures.
+
+MS 1a | Work with decimals.
+MS 1b | Work with standard form.
+MS 1c | Use ratios, fractions and percentages.
+MS 1d | Estimate the answer to a simple calculation.
+MS 2a | Use the right number of significant figures.
+MS 2b | Calculate a mean.
+MS 2c | Draw and read frequency tables, bar charts and histograms.
+MS 2h | Compare sizes using powers of ten.
+MS 3a | Use the symbols =, <, <<, >>, >, ∝ and ~.
+MS 3b | Rearrange an equation.
+MS 3c | Put numbers and units into an equation.
+MS 4a | Move between graphs and numbers.
+MS 4b | Know that y = mx + c is a straight line.
+MS 4c | Plot a graph of two variables.
+MS 4d | Find the gradient and intercept of a straight line.
+MS 4e | Draw a tangent to a curve and use its gradient as a rate.
+MS 5b | Picture and draw shapes in 2D and 3D.
+MS 5c | Calculate areas, and the surface area and volume of cubes.
+
+AT 1 | Measure mass, time, temperature and volume accurately.
+AT 2 | Heat things safely with a Bunsen burner, water bath or electric heater.
+AT 3 | Carry out and follow reactions, including measuring pH.
+AT 4 | Purify and separate mixtures: evaporating, filtering, crystallising, chromatography and distilling.
+AT 5 | Observe reactions, including temperature change and rate.
+AT 6 | Handle and mix gases, liquids and solids safely.
+AT 7 | Set up electrochemical cells.
+AT 8 | Identify unknowns with gas, flame and precipitate tests, and find concentrations of strong acids and alkalis.

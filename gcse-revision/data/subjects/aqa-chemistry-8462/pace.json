@@ -1,0 +1,5 @@
+[
+  { "targetGrade": 7, "daysPerWeek": 5, "minutesPerDay": 15, "caveat": "Rough starting guess, not a research finding." },
+  { "targetGrade": 8, "daysPerWeek": 5, "minutesPerDay": 25, "caveat": "Rough starting guess, not a research finding." },
+  { "targetGrade": 9, "daysPerWeek": 5, "minutesPerDay": 35, "caveat": "Rough starting guess, not a research finding." }
+]

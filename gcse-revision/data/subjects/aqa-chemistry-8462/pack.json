@@ -1,0 +1,97 @@
+{
+ "id": "aqa-chemistry-8462-higher",
+ "subject": "Chemistry",
+ "board": "AQA",
+ "specCode": "8462",
+ "tier": "higher",
+ "specVersion": "1.1, 04 October 2019",
+ "specUrl": "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF",
+ "subjectPageUrl": "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification",
+ "pastPapersUrl": "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/assessment-resources",
+ "separateOnlyLabel": "Chemistry only",
+ "papers": [
+  {
+   "id": "paper-1",
+   "name": "Paper 1",
+   "topicRefs": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ],
+   "marks": 100,
+   "minutes": 105
+  },
+  {
+   "id": "paper-2",
+   "name": "Paper 2",
+   "topicRefs": [
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.10"
+   ],
+   "marks": 100,
+   "minutes": 105,
+   "alsoDrawsOn": [
+    "4.1",
+    "4.2",
+    "4.3"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "ref": "4.1",
+   "title": "Atomic structure and the periodic table",
+   "paperId": "paper-1"
+  },
+  {
+   "ref": "4.2",
+   "title": "Bonding, structure, and the properties of matter",
+   "paperId": "paper-1"
+  },
+  {
+   "ref": "4.3",
+   "title": "Quantitative chemistry",
+   "paperId": "paper-1"
+  },
+  {
+   "ref": "4.4",
+   "title": "Chemical changes",
+   "paperId": "paper-1"
+  },
+  {
+   "ref": "4.5",
+   "title": "Energy changes",
+   "paperId": "paper-1"
+  },
+  {
+   "ref": "4.6",
+   "title": "The rate and extent of chemical change",
+   "paperId": "paper-2"
+  },
+  {
+   "ref": "4.7",
+   "title": "Organic chemistry",
+   "paperId": "paper-2"
+  },
+  {
+   "ref": "4.8",
+   "title": "Chemical analysis",
+   "paperId": "paper-2"
+  },
+  {
+   "ref": "4.9",
+   "title": "Chemistry of the atmosphere",
+   "paperId": "paper-2"
+  },
+  {
+   "ref": "4.10",
+   "title": "Using resources",
+   "paperId": "paper-2"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "gcse-revision",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "check": "node tools/validate.ts",
+    "coverage": "node tools/coverage.ts",
+    "checklist": "node tools/checklist.ts"
+  }
+}

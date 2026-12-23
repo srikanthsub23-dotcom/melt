@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Chemistry spec checklist</title>
+<meta name="claude:search" content="A tick-off checklist of every numbered point in the AQA GCSE Chemistry 8462 specification, with Higher tier and Chemistry only flags and a link to each PDF page. A tile map of all points sits at the top and fills in as points are ticked.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1220);--ink:light-dark(#10162a,#eef1fa);--soft:light-dark(#525a72,#a9b2cc);--line:light-dark(#d5d9e6,#2b3550);--red:light-dark(#c4123f,#ff5a7d);--blue:light-dark(#0b56c4,#6aa8ff);--tile:light-dark(#e9ecf5,#1c2540);--on:light-dark(#fff,#0c1220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+main,header{max-width:1100px;margin:auto;padding-inline:max(16px,3vw)}
+header{padding-block:32px 20px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;font-weight:800;margin:0 0 12px;letter-spacing:-.02em}
+header>p{max-width:66ch;margin:0 0 12px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 32px;margin:24px 0 12px}
+.paper p{margin:0 0 8px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 6px;align-items:start}
+.cols>div{display:grid;gap:4px}
+.tn{font-weight:800;color:var(--ink);text-decoration:none;padding-block:4px}
+.cell{display:grid;place-items:center;height:26px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--tile);border-bottom:5px solid var(--tile);font-variant-numeric:tabular-nums}
+.cell.h,.cell.hp{border-bottom-color:var(--red)}.cell.c{border-bottom-color:var(--blue)}
+.cell.h.c,.cell.hp.c{border-image:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%) 1}
+.cell.done{background:var(--ink);color:var(--bg)}
+.key{color:var(--soft);font-size:15px}
+.key i{display:inline-block;width:22px;height:6px;margin:0 6px 3px 0;vertical-align:middle}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+.bar>div{max-width:1100px;margin:auto;padding:8px max(16px,3vw);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.bar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 14px;border:0;background:none;color:var(--ink);border-radius:4px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar output{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
+h2{font-size:28px;line-height:1.15;font-weight:800;margin:52px 0 4px}
+h3{font-size:17px;font-weight:600;color:var(--soft);margin:24px 0 0}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+li:target{background:var(--tile)}
+label{display:flex;gap:10px;align-items:start;min-height:44px;cursor:pointer;font-variant-numeric:tabular-nums}
+input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--ink);flex:none}
+h4{font-size:17px;line-height:1.35;font-weight:800;margin:0}h4:empty{display:none}
+li p{margin:2px 0 0;max-width:70ch}
+.part strong{color:var(--red)}
+.tags{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px;font-weight:600}
+.th{color:var(--red)}.tc{color:var(--blue)}
+.note{max-width:66ch;color:var(--soft);margin:6px 0 0}
+[data-show=higher] li:not(.h,.hp),[data-show=chem] li:not(.c),[data-show=left] li.done{display:none}
+main>p{margin:52px 0}
+@media(max-width:560px){li{grid-template-columns:minmax(0,1fr)}label{min-height:32px;align-items:center}.bar button{padding:0 9px}}
+</style></head><body>
+<header><h1>AQA Chemistry 8462 checklist</h1>
+<p>Every numbered point in section 4 of the specification: 124 points in 10 topics. 17 are entirely Higher tier, 15 have a Higher part, and 31 are Chemistry only. The practicals and skills follow at the end.</p>
+<p>To check it, open the <a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF">AQA PDF</a> (version 1.1, 04 October 2019) beside this page. Tick a point when its number, heading and flags match. The descriptions are our own plain wording, so they should agree in meaning, not word for word. Ticks are saved in this browser only.</p>
+<div class="map"><div class="paper"><p><strong>Paper 1</strong> 66 points</p><div class="cols"><div><a class="tn" href="#topic-4-1">4.1</a><a class="cell hp" data-for="p-4-1-1-1" href="#p-4-1-1-1" aria-label="4.1.1.1 Atoms, elements and compounds">1.1</a><a class="cell " data-for="p-4-1-1-2" href="#p-4-1-1-2" aria-label="4.1.1.2 Mixtures">1.2</a><a class="cell " data-for="p-4-1-1-3" href="#p-4-1-1-3" aria-label="4.1.1.3 The development of the model of the atom">1.3</a><a class="cell " data-for="p-4-1-1-4" href="#p-4-1-1-4" aria-label="4.1.1.4 Relative electrical charges of subatomic particles">1.4</a><a class="cell " data-for="p-4-1-1-5" href="#p-4-1-1-5" aria-label="4.1.1.5 Size and mass of atoms">1.5</a><a class="cell " data-for="p-4-1-1-6" href="#p-4-1-1-6" aria-label="4.1.1.6 Relative atomic mass">1.6</a><a class="cell " data-for="p-4-1-1-7" href="#p-4-1-1-7" aria-label="4.1.1.7 Electronic structure">1.7</a><a class="cell " data-for="p-4-1-2-1" href="#p-4-1-2-1" aria-label="4.1.2.1 The periodic table">2.1</a><a class="cell " data-for="p-4-1-2-2" href="#p-4-1-2-2" aria-label="4.1.2.2 Development of the periodic table">2.2</a><a class="cell " data-for="p-4-1-2-3" href="#p-4-1-2-3" aria-label="4.1.2.3 Metals and non-metals">2.3</a><a class="cell " data-for="p-4-1-2-4" href="#p-4-1-2-4" aria-label="4.1.2.4 Group 0">2.4</a><a class="cell " data-for="p-4-1-2-5" href="#p-4-1-2-5" aria-label="4.1.2.5 Group 1">2.5</a><a class="cell " data-for="p-4-1-2-6" href="#p-4-1-2-6" aria-label="4.1.2.6 Group 7">2.6</a><a class="cell c" data-for="p-4-1-3-1" href="#p-4-1-3-1" aria-label="4.1.3.1 Comparison with Group 1 elements">3.1</a><a class="cell c" data-for="p-4-1-3-2" href="#p-4-1-3-2" aria-label="4.1.3.2 Typical properties">3.2</a></div><div><a class="tn" href="#topic-4-2">4.2</a><a class="cell " data-for="p-4-2-1-1" href="#p-4-2-1-1" aria-label="4.2.1.1 Chemical bonds">1.1</a><a class="cell " data-for="p-4-2-1-2" href="#p-4-2-1-2" aria-label="4.2.1.2 Ionic bonding">1.2</a><a class="cell " data-for="p-4-2-1-3" href="#p-4-2-1-3" aria-label="4.2.1.3 Ionic compounds">1.3</a><a class="cell " data-for="p-4-2-1-4" href="#p-4-2-1-4" aria-label="4.2.1.4 Covalent bonding">1.4</a><a class="cell " data-for="p-4-2-1-5" href="#p-4-2-1-5" aria-label="4.2.1.5 Metallic bonding">1.5</a><a class="cell hp" data-for="p-4-2-2-1" href="#p-4-2-2-1" aria-label="4.2.2.1 The three states of matter">2.1</a><a class="cell " data-for="p-4-2-2-2" href="#p-4-2-2-2" aria-label="4.2.2.2 State symbols">2.2</a><a class="cell " data-for="p-4-2-2-3" href="#p-4-2-2-3" aria-label="4.2.2.3 Properties of ionic compounds">2.3</a><a class="cell " data-for="p-4-2-2-4" href="#p-4-2-2-4" aria-label="4.2.2.4 Properties of small molecules">2.4</a><a class="cell " data-for="p-4-2-2-5" href="#p-4-2-2-5" aria-label="4.2.2.5 Polymers">2.5</a><a class="cell " data-for="p-4-2-2-6" href="#p-4-2-2-6" aria-label="4.2.2.6 Giant covalent structures">2.6</a><a class="cell " data-for="p-4-2-2-7" href="#p-4-2-2-7" aria-label="4.2.2.7 Properties of metals and alloys">2.7</a><a class="cell " data-for="p-4-2-2-8" href="#p-4-2-2-8" aria-label="4.2.2.8 Metals as conductors">2.8</a><a class="cell " data-for="p-4-2-3-1" href="#p-4-2-3-1" aria-label="4.2.3.1 Diamond">3.1</a><a class="cell " data-for="p-4-2-3-2" href="#p-4-2-3-2" aria-label="4.2.3.2 Graphite">3.2</a><a class="cell " data-for="p-4-2-3-3" href="#p-4-2-3-3" aria-label="4.2.3.3 Graphene and fullerenes">3.3</a><a class="cell c" data-for="p-4-2-4-1" href="#p-4-2-4-1" aria-label="4.2.4.1 Sizes of particles and their properties">4.1</a><a class="cell c" data-for="p-4-2-4-2" href="#p-4-2-4-2" aria-label="4.2.4.2 Uses of nanoparticles">4.2</a></div><div><a class="tn" href="#topic-4-3">4.3</a><a class="cell " data-for="p-4-3-1-1" href="#p-4-3-1-1" aria-label="4.3.1.1 Conservation of mass and balanced chemical equations">1.1</a><a class="cell " data-for="p-4-3-1-2" href="#p-4-3-1-2" aria-label="4.3.1.2 Relative formula mass">1.2</a><a class="cell " data-for="p-4-3-1-3" href="#p-4-3-1-3" aria-label="4.3.1.3 Mass changes when a reactant or product is a gas">1.3</a><a class="cell " data-for="p-4-3-1-4" href="#p-4-3-1-4" aria-label="4.3.1.4 Chemical measurements">1.4</a><a class="cell h" data-for="p-4-3-2-1" href="#p-4-3-2-1" aria-label="4.3.2.1 Moles">2.1</a><a class="cell h" data-for="p-4-3-2-2" href="#p-4-3-2-2" aria-label="4.3.2.2 Amounts of substances in equations">2.2</a><a class="cell h" data-for="p-4-3-2-3" href="#p-4-3-2-3" aria-label="4.3.2.3 Using moles to balance equations">2.3</a><a class="cell h" data-for="p-4-3-2-4" href="#p-4-3-2-4" aria-label="4.3.2.4 Limiting reactants">2.4</a><a class="cell hp" data-for="p-4-3-2-5" href="#p-4-3-2-5" aria-label="4.3.2.5 Concentration of solutions">2.5</a><a class="cell hp c" data-for="p-4-3-3-1" href="#p-4-3-3-1" aria-label="4.3.3.1 Percentage yield">3.1</a><a class="cell hp c" data-for="p-4-3-3-2" href="#p-4-3-3-2" aria-label="4.3.3.2 Atom economy">3.2</a><a class="cell h c" data-for="p-4-3-4" href="#p-4-3-4" aria-label="4.3.4 Using concentrations of solutions in mol/dm³">4</a><a class="cell h c" data-for="p-4-3-5" href="#p-4-3-5" aria-label="4.3.5 Use of amount of substance in relation to volumes of gases">5</a></div><div><a class="tn" href="#topic-4-4">4.4</a><a class="cell " data-for="p-4-4-1-1" href="#p-4-4-1-1" aria-label="4.4.1.1 Metal oxides">1.1</a><a class="cell " data-for="p-4-4-1-2" href="#p-4-4-1-2" aria-label="4.4.1.2 The reactivity series">1.2</a><a class="cell " data-for="p-4-4-1-3" href="#p-4-4-1-3" aria-label="4.4.1.3 Extraction of metals and reduction">1.3</a><a class="cell h" data-for="p-4-4-1-4" href="#p-4-4-1-4" aria-label="4.4.1.4 Oxidation and reduction in terms of electrons">1.4</a><a class="cell hp" data-for="p-4-4-2-1" href="#p-4-4-2-1" aria-label="4.4.2.1 Reactions of acids with metals">2.1</a><a class="cell " data-for="p-4-4-2-2" href="#p-4-4-2-2" aria-label="4.4.2.2 Neutralisation of acids and salt production">2.2</a><a class="cell " data-for="p-4-4-2-3" href="#p-4-4-2-3" aria-label="4.4.2.3 Soluble salts">2.3</a><a class="cell " data-for="p-4-4-2-4" href="#p-4-4-2-4" aria-label="4.4.2.4 The pH scale and neutralisation">2.4</a><a class="cell hp c" data-for="p-4-4-2-5" href="#p-4-4-2-5" aria-label="4.4.2.5 Titrations">2.5</a><a class="cell h" data-for="p-4-4-2-6" href="#p-4-4-2-6" aria-label="4.4.2.6 Strong and weak acids">2.6</a><a class="cell hp" data-for="p-4-4-3-1" href="#p-4-4-3-1" aria-label="4.4.3.1 The process of electrolysis">3.1</a><a class="cell hp" data-for="p-4-4-3-2" href="#p-4-4-3-2" aria-label="4.4.3.2 Electrolysis of molten ionic compounds">3.2</a><a class="cell hp" data-for="p-4-4-3-3" href="#p-4-4-3-3" aria-label="4.4.3.3 Using electrolysis to extract metals">3.3</a><a class="cell hp" data-for="p-4-4-3-4" href="#p-4-4-3-4" aria-label="4.4.3.4 Electrolysis of aqueous solutions">3.4</a><a class="cell h" data-for="p-4-4-3-5" href="#p-4-4-3-5" aria-label="4.4.3.5 Representation of reactions at electrodes as half equations">3.5</a></div><div><a class="tn" href="#topic-4-5">4.5</a><a class="cell " data-for="p-4-5-1-1" href="#p-4-5-1-1" aria-label="4.5.1.1 Energy transfer during exothermic and endothermic reactions">1.1</a><a class="cell " data-for="p-4-5-1-2" href="#p-4-5-1-2" aria-label="4.5.1.2 Reaction profiles">1.2</a><a class="cell h" data-for="p-4-5-1-3" href="#p-4-5-1-3" aria-label="4.5.1.3 The energy change of reactions">1.3</a><a class="cell c" data-for="p-4-5-2-1" href="#p-4-5-2-1" aria-label="4.5.2.1 Cells and batteries">2.1</a><a class="cell hp c" data-for="p-4-5-2-2" href="#p-4-5-2-2" aria-label="4.5.2.2 Fuel cells">2.2</a></div></div></div><div class="paper"><p><strong>Paper 2</strong> 58 points</p><div class="cols"><div><a class="tn" href="#topic-4-6">4.6</a><a class="cell hp" data-for="p-4-6-1-1" href="#p-4-6-1-1" aria-label="4.6.1.1 Calculating rates of reactions">1.1</a><a class="cell " data-for="p-4-6-1-2" href="#p-4-6-1-2" aria-label="4.6.1.2 Factors which affect the rates of chemical reactions">1.2</a><a class="cell " data-for="p-4-6-1-3" href="#p-4-6-1-3" aria-label="4.6.1.3 Collision theory and activation energy">1.3</a><a class="cell " data-for="p-4-6-1-4" href="#p-4-6-1-4" aria-label="4.6.1.4 Catalysts">1.4</a><a class="cell " data-for="p-4-6-2-1" href="#p-4-6-2-1" aria-label="4.6.2.1 Reversible reactions">2.1</a><a class="cell " data-for="p-4-6-2-2" href="#p-4-6-2-2" aria-label="4.6.2.2 Energy changes and reversible reactions">2.2</a><a class="cell " data-for="p-4-6-2-3" href="#p-4-6-2-3" aria-label="4.6.2.3 Equilibrium">2.3</a><a class="cell h" data-for="p-4-6-2-4" href="#p-4-6-2-4" aria-label="4.6.2.4 The effect of changing conditions on equilibrium">2.4</a><a class="cell h" data-for="p-4-6-2-5" href="#p-4-6-2-5" aria-label="4.6.2.5 The effect of changing concentration">2.5</a><a class="cell h" data-for="p-4-6-2-6" href="#p-4-6-2-6" aria-label="4.6.2.6 The effect of temperature changes on equilibrium">2.6</a><a class="cell h" data-for="p-4-6-2-7" href="#p-4-6-2-7" aria-label="4.6.2.7 The effect of pressure changes on equilibrium">2.7</a></div><div><a class="tn" href="#topic-4-7">4.7</a><a class="cell " data-for="p-4-7-1-1" href="#p-4-7-1-1" aria-label="4.7.1.1 Crude oil, hydrocarbons and alkanes">1.1</a><a class="cell " data-for="p-4-7-1-2" href="#p-4-7-1-2" aria-label="4.7.1.2 Fractional distillation and petrochemicals">1.2</a><a class="cell " data-for="p-4-7-1-3" href="#p-4-7-1-3" aria-label="4.7.1.3 Properties of hydrocarbons">1.3</a><a class="cell " data-for="p-4-7-1-4" href="#p-4-7-1-4" aria-label="4.7.1.4 Cracking and alkenes">1.4</a><a class="cell c" data-for="p-4-7-2-1" href="#p-4-7-2-1" aria-label="4.7.2.1 Structure and formulae of alkenes">2.1</a><a class="cell c" data-for="p-4-7-2-2" href="#p-4-7-2-2" aria-label="4.7.2.2 Reactions of alkenes">2.2</a><a class="cell c" data-for="p-4-7-2-3" href="#p-4-7-2-3" aria-label="4.7.2.3 Alcohols">2.3</a><a class="cell hp c" data-for="p-4-7-2-4" href="#p-4-7-2-4" aria-label="4.7.2.4 Carboxylic acids">2.4</a><a class="cell c" data-for="p-4-7-3-1" href="#p-4-7-3-1" aria-label="4.7.3.1 Addition polymerisation">3.1</a><a class="cell h c" data-for="p-4-7-3-2" href="#p-4-7-3-2" aria-label="4.7.3.2 Condensation polymerisation">3.2</a><a class="cell h c" data-for="p-4-7-3-3" href="#p-4-7-3-3" aria-label="4.7.3.3 Amino acids">3.3</a><a class="cell c" data-for="p-4-7-3-4" href="#p-4-7-3-4" aria-label="4.7.3.4 DNA (deoxyribonucleic acid) and other naturally occurring polymers">3.4</a></div><div><a class="tn" href="#topic-4-8">4.8</a><a class="cell " data-for="p-4-8-1-1" href="#p-4-8-1-1" aria-label="4.8.1.1 Pure substances">1.1</a><a class="cell " data-for="p-4-8-1-2" href="#p-4-8-1-2" aria-label="4.8.1.2 Formulations">1.2</a><a class="cell " data-for="p-4-8-1-3" href="#p-4-8-1-3" aria-label="4.8.1.3 Chromatography">1.3</a><a class="cell " data-for="p-4-8-2-1" href="#p-4-8-2-1" aria-label="4.8.2.1 Test for hydrogen">2.1</a><a class="cell " data-for="p-4-8-2-2" href="#p-4-8-2-2" aria-label="4.8.2.2 Test for oxygen">2.2</a><a class="cell " data-for="p-4-8-2-3" href="#p-4-8-2-3" aria-label="4.8.2.3 Test for carbon dioxide">2.3</a><a class="cell " data-for="p-4-8-2-4" href="#p-4-8-2-4" aria-label="4.8.2.4 Test for chlorine">2.4</a><a class="cell c" data-for="p-4-8-3-1" href="#p-4-8-3-1" aria-label="4.8.3.1 Flame tests">3.1</a><a class="cell c" data-for="p-4-8-3-2" href="#p-4-8-3-2" aria-label="4.8.3.2 Metal hydroxides">3.2</a><a class="cell c" data-for="p-4-8-3-3" href="#p-4-8-3-3" aria-label="4.8.3.3 Carbonates">3.3</a><a class="cell c" data-for="p-4-8-3-4" href="#p-4-8-3-4" aria-label="4.8.3.4 Halides">3.4</a><a class="cell c" data-for="p-4-8-3-5" href="#p-4-8-3-5" aria-label="4.8.3.5 Sulfates">3.5</a><a class="cell c" data-for="p-4-8-3-6" href="#p-4-8-3-6" aria-label="4.8.3.6 Instrumental methods">3.6</a><a class="cell c" data-for="p-4-8-3-7" href="#p-4-8-3-7" aria-label="4.8.3.7 Flame emission spectroscopy">3.7</a></div><div><a class="tn" href="#topic-4-9">4.9</a><a class="cell " data-for="p-4-9-1-1" href="#p-4-9-1-1" aria-label="4.9.1.1 The proportions of different gases in the atmosphere">1.1</a><a class="cell " data-for="p-4-9-1-2" href="#p-4-9-1-2" aria-label="4.9.1.2 The Earth&#39;s early atmosphere">1.2</a><a class="cell " data-for="p-4-9-1-3" href="#p-4-9-1-3" aria-label="4.9.1.3 How oxygen increased">1.3</a><a class="cell " data-for="p-4-9-1-4" href="#p-4-9-1-4" aria-label="4.9.1.4 How carbon dioxide decreased">1.4</a><a class="cell " data-for="p-4-9-2-1" href="#p-4-9-2-1" aria-label="4.9.2.1 Greenhouse gases">2.1</a><a class="cell " data-for="p-4-9-2-2" href="#p-4-9-2-2" aria-label="4.9.2.2 Human activities which contribute to an increase in greenhouse gases in the atmosphere">2.2</a><a class="cell " data-for="p-4-9-2-3" href="#p-4-9-2-3" aria-label="4.9.2.3 Global climate change">2.3</a><a class="cell " data-for="p-4-9-2-4" href="#p-4-9-2-4" aria-label="4.9.2.4 The carbon footprint and its reduction">2.4</a><a class="cell " data-for="p-4-9-3-1" href="#p-4-9-3-1" aria-label="4.9.3.1 Atmospheric pollutants from fuels">3.1</a><a class="cell " data-for="p-4-9-3-2" href="#p-4-9-3-2" aria-label="4.9.3.2 Properties and effects of atmospheric pollutants">3.2</a></div><div><a class="tn" href="#topic-4-10">4.10</a><a class="cell " data-for="p-4-10-1-1" href="#p-4-10-1-1" aria-label="4.10.1.1 Using the Earth&#39;s resources and sustainable development">1.1</a><a class="cell " data-for="p-4-10-1-2" href="#p-4-10-1-2" aria-label="4.10.1.2 Potable water">1.2</a><a class="cell " data-for="p-4-10-1-3" href="#p-4-10-1-3" aria-label="4.10.1.3 Waste water treatment">1.3</a><a class="cell h" data-for="p-4-10-1-4" href="#p-4-10-1-4" aria-label="4.10.1.4 Alternative methods of extracting metals">1.4</a><a class="cell " data-for="p-4-10-2-1" href="#p-4-10-2-1" aria-label="4.10.2.1 Life cycle assessment">2.1</a><a class="cell " data-for="p-4-10-2-2" href="#p-4-10-2-2" aria-label="4.10.2.2 Ways of reducing the use of resources">2.2</a><a class="cell c" data-for="p-4-10-3-1" href="#p-4-10-3-1" aria-label="4.10.3.1 Corrosion and its prevention">3.1</a><a class="cell c" data-for="p-4-10-3-2" href="#p-4-10-3-2" aria-label="4.10.3.2 Alloys as useful materials">3.2</a><a class="cell c" data-for="p-4-10-3-3" href="#p-4-10-3-3" aria-label="4.10.3.3 Ceramics, polymers and composites">3.3</a><a class="cell hp c" data-for="p-4-10-4-1" href="#p-4-10-4-1" aria-label="4.10.4.1 The Haber process">4.1</a><a class="cell c" data-for="p-4-10-4-2" href="#p-4-10-4-2" aria-label="4.10.4.2 Production and uses of NPK fertilisers">4.2</a></div></div></div></div>
+<p class="key"><i style="background:var(--red)"></i>Higher only, all or part &emsp;<i style="background:var(--blue)"></i>Chemistry only &emsp;<i style="background:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%)"></i>Both</p></header>
+<div class="bar"><div><button data-f="all">All</button><button data-f="higher">Higher</button><button data-f="chem">Chemistry only</button><button data-f="left">Not ticked</button><output></output></div></div>
+<main data-show="all"><section id="topic-4-1"><h2>4.1 Atomic structure and the periodic table</h2><h3>4.1.1 A simple model of the atom, symbols, relative atomic mass, electronic charge and isotopes</h3><ul><li id="p-4-1-1-1" class="hp">
+<label><input type="checkbox" id="t-p-4-1-1-1"><b>4.1.1.1</b></label>
+<div><h4>Atoms, elements and compounds</h4><p>What atoms, elements and compounds are; chemical symbols and formulae; naming compounds; writing word equations and balanced symbol equations.</p><p class="part"><strong>Higher only:</strong> writing balanced half equations and ionic equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=18">PDF page 18</a></p></div></li><li id="p-4-1-1-2" class="">
+<label><input type="checkbox" id="t-p-4-1-1-2"><b>4.1.1.2</b></label>
+<div><h4>Mixtures</h4><p>A mixture is not chemically joined, so physical methods can separate it: filtration, crystallisation, simple and fractional distillation, chromatography. Choose the right one for a given mixture.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=19">PDF page 19</a></p></div></li><li id="p-4-1-1-3" class="">
+<label><input type="checkbox" id="t-p-4-1-1-3"><b>4.1.1.3</b></label>
+<div><h4>The development of the model of the atom</h4><p>How ideas about the atom changed: solid sphere, plum pudding, nuclear model, Bohr&#39;s energy levels, protons, then Chadwick&#39;s neutrons, and which evidence caused each change. Compare the plum pudding and nuclear models.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=19">PDF page 19</a></p></div></li><li id="p-4-1-1-4" class="">
+<label><input type="checkbox" id="t-p-4-1-1-4"><b>4.1.1.4</b></label>
+<div><h4>Relative electrical charges of subatomic particles</h4><p>Charges of protons, neutrons and electrons; why an atom is neutral overall; atomic number is the number of protons.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=20">PDF page 20</a></p></div></li><li id="p-4-1-1-5" class="">
+<label><input type="checkbox" id="t-p-4-1-1-5"><b>4.1.1.5</b></label>
+<div><h4>Size and mass of atoms</h4><p>How tiny atoms and nuclei are, including standard form and nanometres; relative masses of the particles; mass number; isotopes; working out protons, neutrons and electrons in atoms and ions.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=21">PDF page 21</a></p></div></li><li id="p-4-1-1-6" class="">
+<label><input type="checkbox" id="t-p-4-1-1-6"><b>4.1.1.6</b></label>
+<div><h4>Relative atomic mass</h4><p>Relative atomic mass is an average weighted by how common each isotope is. Calculate it from percentage abundances.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=21">PDF page 21</a></p></div></li><li id="p-4-1-1-7" class="">
+<label><input type="checkbox" id="t-p-4-1-1-7"><b>4.1.1.7</b></label>
+<div><h4>Electronic structure</h4><p>How electrons fill shells (energy levels) for the first 20 elements, shown as numbers such as 2,8,1 or as a diagram.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=22">PDF page 22</a></p></div></li></ul><h3>4.1.2 The periodic table</h3><ul><li id="p-4-1-2-1" class="">
+<label><input type="checkbox" id="t-p-4-1-2-1"><b>4.1.2.1</b></label>
+<div><h4>The periodic table</h4><p>The table is in atomic number order. Elements in one group have the same number of outer electrons, so they react alike. Predict reactions from an element&#39;s position.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=22">PDF page 22</a></p></div></li><li id="p-4-1-2-2" class="">
+<label><input type="checkbox" id="t-p-4-1-2-2"><b>4.1.2.2</b></label>
+<div><h4>Development of the periodic table</h4><p>Early tables used atomic weight and had faults. Mendeleev left gaps and swapped some elements; later discoveries and isotopes showed why he was right.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=23">PDF page 23</a></p></div></li><li id="p-4-1-2-3" class="">
+<label><input type="checkbox" id="t-p-4-1-2-3"><b>4.1.2.3</b></label>
+<div><h4>Metals and non-metals</h4><p>Metals form positive ions and sit to the left and bottom; non-metals do not and sit to the right and top. Compare their properties and link them to electron arrangement.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=23">PDF page 23</a></p></div></li><li id="p-4-1-2-4" class="">
+<label><input type="checkbox" id="t-p-4-1-2-4"><b>4.1.2.4</b></label>
+<div><h4>Group 0</h4><p>Noble gases are unreactive because their outer shells are full. Boiling point rises down the group.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=24">PDF page 24</a></p></div></li><li id="p-4-1-2-5" class="">
+<label><input type="checkbox" id="t-p-4-1-2-5"><b>4.1.2.5</b></label>
+<div><h4>Group 1</h4><p>Alkali metals have one outer electron. How lithium, sodium and potassium react with oxygen, chlorine and water, and why reactivity rises down the group.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=24">PDF page 24</a></p></div></li><li id="p-4-1-2-6" class="">
+<label><input type="checkbox" id="t-p-4-1-2-6"><b>4.1.2.6</b></label>
+<div><h4>Group 7</h4><p>Halogens have seven outer electrons and exist as pairs of atoms. Reactivity falls and melting and boiling points rise down the group. A more reactive halogen displaces a less reactive one.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=25">PDF page 25</a></p></div></li></ul><h3>4.1.3 Properties of transition metals</h3><ul><li id="p-4-1-3-1" class="c">
+<label><input type="checkbox" id="t-p-4-1-3-1"><b>4.1.3.1</b></label>
+<div><h4>Comparison with Group 1 elements</h4><p>Compare transition metals (Cr, Mn, Fe, Co, Ni, Cu) with Group 1 for melting point, density, strength, hardness and reactivity.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=25">PDF page 25</a></p></div></li><li id="p-4-1-3-2" class="c">
+<label><input type="checkbox" id="t-p-4-1-3-2"><b>4.1.3.2</b></label>
+<div><h4>Typical properties</h4><p>Transition elements form ions with different charges, make coloured compounds and work as catalysts, with examples.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=26">PDF page 26</a></p></div></li></ul></section><section id="topic-4-2"><h2>4.2 Bonding, structure, and the properties of matter</h2><h3>4.2.1 Chemical bonds, ionic, covalent and metallic</h3><ul><li id="p-4-2-1-1" class="">
+<label><input type="checkbox" id="t-p-4-2-1-1"><b>4.2.1.1</b></label>
+<div><h4>Chemical bonds</h4><p>The three strong bonds: ionic (oppositely charged ions), covalent (shared pairs of electrons) and metallic (shared delocalised electrons), and which kinds of element form each.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=26">PDF page 26</a></p></div></li><li id="p-4-2-1-2" class="">
+<label><input type="checkbox" id="t-p-4-2-1-2"><b>4.2.1.2</b></label>
+<div><h4>Ionic bonding</h4><p>Metals lose outer electrons and non-metals gain them, making ions with noble gas arrangements. Draw dot and cross diagrams and work out ion charges for Groups 1, 2, 6 and 7.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=27">PDF page 27</a></p></div></li><li id="p-4-2-1-3" class="">
+<label><input type="checkbox" id="t-p-4-2-1-3"><b>4.2.1.3</b></label>
+<div><h4>Ionic compounds</h4><p>An ionic compound is a giant lattice held by attraction in all directions. Read different types of diagram, know their limitations, and find the empirical formula from one.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=27">PDF page 27</a></p></div></li><li id="p-4-2-1-4" class="">
+<label><input type="checkbox" id="t-p-4-2-1-4"><b>4.2.1.4</b></label>
+<div><h4>Covalent bonding</h4><p>Sharing electron pairs makes strong covalent bonds in small molecules, polymers and giant structures. Draw dot and cross diagrams for H<sub>2</sub>, Cl<sub>2</sub>, O<sub>2</sub>, N<sub>2</sub>, HCl, H<sub>2</sub>O, NH<sub>3</sub> and CH<sub>4</sub>, and find molecular formulae from models.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=29">PDF page 29</a></p></div></li><li id="p-4-2-1-5" class="">
+<label><input type="checkbox" id="t-p-4-2-1-5"><b>4.2.1.5</b></label>
+<div><h4>Metallic bonding</h4><p>Metals are giant regular structures of atoms whose outer electrons are delocalised, which gives strong metallic bonds.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=30">PDF page 30</a></p></div></li></ul><h3>4.2.2 How bonding and structure are related to the properties of substances</h3><ul><li id="p-4-2-2-1" class="hp">
+<label><input type="checkbox" id="t-p-4-2-2-1"><b>4.2.2.1</b></label>
+<div><h4>The three states of matter</h4><p>Solids, liquids and gases in the particle model; energy and forces when state changes; predict the state at a given temperature.</p><p class="part"><strong>Higher only:</strong> limitations of the model (no forces shown, all particles drawn as solid spheres).</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=31">PDF page 31</a></p></div></li><li id="p-4-2-2-2" class="">
+<label><input type="checkbox" id="t-p-4-2-2-2"><b>4.2.2.2</b></label>
+<div><h4>State symbols</h4><p>Use (s), (l), (g) and (aq) correctly in equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=32">PDF page 32</a></p></div></li><li id="p-4-2-2-3" class="">
+<label><input type="checkbox" id="t-p-4-2-2-3"><b>4.2.2.3</b></label>
+<div><h4>Properties of ionic compounds</h4><p>Why ionic compounds have high melting and boiling points, and why they conduct when molten or dissolved but not when solid.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=32">PDF page 32</a></p></div></li><li id="p-4-2-2-4" class="">
+<label><input type="checkbox" id="t-p-4-2-2-4"><b>4.2.2.4</b></label>
+<div><h4>Properties of small molecules</h4><p>Why small-molecule substances melt and boil at low temperatures: weak forces between molecules are overcome, not covalent bonds. Bigger molecules have stronger forces. Why they do not conduct.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=32">PDF page 32</a></p></div></li><li id="p-4-2-2-5" class="">
+<label><input type="checkbox" id="t-p-4-2-2-5"><b>4.2.2.5</b></label>
+<div><h4>Polymers</h4><p>Polymers are very large covalent molecules with fairly strong forces between them, so they are solid at room temperature. Recognise them from diagrams.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=33">PDF page 33</a></p></div></li><li id="p-4-2-2-6" class="">
+<label><input type="checkbox" id="t-p-4-2-2-6"><b>4.2.2.6</b></label>
+<div><h4>Giant covalent structures</h4><p>Diamond, graphite and silicon dioxide have very high melting points because many strong covalent bonds must be broken. Recognise giant covalent structures from diagrams.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=33">PDF page 33</a></p></div></li><li id="p-4-2-2-7" class="">
+<label><input type="checkbox" id="t-p-4-2-2-7"><b>4.2.2.7</b></label>
+<div><h4>Properties of metals and alloys</h4><p>Why metals have high melting points and can be bent, and why alloys are harder: different-sized atoms distort the layers.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=33">PDF page 33</a></p></div></li><li id="p-4-2-2-8" class="">
+<label><input type="checkbox" id="t-p-4-2-2-8"><b>4.2.2.8</b></label>
+<div><h4>Metals as conductors</h4><p>Delocalised electrons carry charge and energy, so metals conduct electricity and heat.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=33">PDF page 33</a></p></div></li></ul><h3>4.2.3 Structure and bonding of carbon</h3><ul><li id="p-4-2-3-1" class="">
+<label><input type="checkbox" id="t-p-4-2-3-1"><b>4.2.3.1</b></label>
+<div><h4>Diamond</h4><p>Each carbon atom in diamond has four covalent bonds, which explains why it is hard, has a very high melting point and does not conduct.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=34">PDF page 34</a></p></div></li><li id="p-4-2-3-2" class="">
+<label><input type="checkbox" id="t-p-4-2-3-2"><b>4.2.3.2</b></label>
+<div><h4>Graphite</h4><p>Each carbon atom in graphite has three bonds in layers of hexagons, with one delocalised electron. This explains why it is slippery and conducts.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=34">PDF page 34</a></p></div></li><li id="p-4-2-3-3" class="">
+<label><input type="checkbox" id="t-p-4-2-3-3"><b>4.2.3.3</b></label>
+<div><h4>Graphene and fullerenes</h4><p>Graphene is one layer of graphite. Fullerenes, including C<sub>60</sub> and carbon nanotubes, are hollow. Their structures, properties and uses.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=35">PDF page 35</a></p></div></li></ul><h3>4.2.4 Bulk and surface properties of matter including nanoparticles</h3><ul><li id="p-4-2-4-1" class="c">
+<label><input type="checkbox" id="t-p-4-2-4-1"><b>4.2.4.1</b></label>
+<div><h4>Sizes of particles and their properties</h4><p>Nanoparticles are 1 to 100 nm across. Compare them with atoms, fine particles and coarse particles, and calculate surface area to volume ratios to explain their unusual properties.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=35">PDF page 35</a></p></div></li><li id="p-4-2-4-2" class="c">
+<label><input type="checkbox" id="t-p-4-2-4-2"><b>4.2.4.2</b></label>
+<div><h4>Uses of nanoparticles</h4><p>Uses of nanoparticles, such as medicine, electronics, sun cream and catalysts, weighed against possible risks.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=36">PDF page 36</a></p></div></li></ul></section><section id="topic-4-3"><h2>4.3 Quantitative chemistry</h2><h3>4.3.1 Chemical measurements, conservation of mass and the quantitative interpretation of chemical equations</h3><ul><li id="p-4-3-1-1" class="">
+<label><input type="checkbox" id="t-p-4-3-1-1"><b>4.3.1.1</b></label>
+<div><h4>Conservation of mass and balanced chemical equations</h4><p>Atoms are not made or lost in a reaction, so total mass stays the same and equations must balance. What the big and small numbers in an equation mean.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=37">PDF page 37</a></p></div></li><li id="p-4-3-1-2" class="">
+<label><input type="checkbox" id="t-p-4-3-1-2"><b>4.3.1.2</b></label>
+<div><h4>Relative formula mass</h4><p>Add relative atomic masses to get relative formula mass (Mr). Totals match on both sides of a balanced equation. Calculate percentage by mass.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=37">PDF page 37</a></p></div></li><li id="p-4-3-1-3" class="">
+<label><input type="checkbox" id="t-p-4-3-1-3"><b>4.3.1.3</b></label>
+<div><h4>Mass changes when a reactant or product is a gas</h4><p>Why mass can seem to rise or fall when a gas is taken in or escapes, explained with the equation and particles.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=37">PDF page 37</a></p></div></li><li id="p-4-3-1-4" class="">
+<label><input type="checkbox" id="t-p-4-3-1-4"><b>4.3.1.4</b></label>
+<div><h4>Chemical measurements</h4><p>Every measurement has some uncertainty. Show the spread of results and estimate uncertainty from the range about the mean.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=38">PDF page 38</a></p></div></li></ul><h3>4.3.2 Use of amount of substance in relation to masses of pure substances</h3><ul><li id="p-4-3-2-1" class="h">
+<label><input type="checkbox" id="t-p-4-3-2-1"><b>4.3.2.1</b></label>
+<div><h4>Moles</h4><p>The mole, the Avogadro constant (6.02 x 10²³), and converting between mass and moles using Mr.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=38">PDF page 38</a></p></div></li><li id="p-4-3-2-2" class="h">
+<label><input type="checkbox" id="t-p-4-3-2-2"><b>4.3.2.2</b></label>
+<div><h4>Amounts of substances in equations</h4><p>Use a balanced equation as a recipe in moles to calculate masses of reactants or products.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=39">PDF page 39</a></p></div></li><li id="p-4-3-2-3" class="h">
+<label><input type="checkbox" id="t-p-4-3-2-3"><b>4.3.2.3</b></label>
+<div><h4>Using moles to balance equations</h4><p>Turn masses into moles, then into a whole-number ratio, to find the balancing numbers.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=39">PDF page 39</a></p></div></li><li id="p-4-3-2-4" class="h">
+<label><input type="checkbox" id="t-p-4-3-2-4"><b>4.3.2.4</b></label>
+<div><h4>Limiting reactants</h4><p>The reactant that runs out first limits how much product forms. Explain and work out its effect in moles or grams.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=40">PDF page 40</a></p></div></li><li id="p-4-3-2-5" class="hp">
+<label><input type="checkbox" id="t-p-4-3-2-5"><b>4.3.2.5</b></label>
+<div><h4>Concentration of solutions</h4><p>Concentration in g/dm³, and finding the mass of solute in a given volume.</p><p class="part"><strong>Higher only:</strong> explaining how concentration depends on both the mass of solute and the volume of solution.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=40">PDF page 40</a></p></div></li></ul><h3>4.3.3 Yield and atom economy of chemical reactions</h3><ul><li id="p-4-3-3-1" class="hp c">
+<label><input type="checkbox" id="t-p-4-3-3-1"><b>4.3.3.1</b></label>
+<div><h4>Percentage yield</h4><p>Why you rarely get all the product you expect, and how to calculate percentage yield.</p><p class="part"><strong>Higher only:</strong> calculating the theoretical mass of product from a balanced equation.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=41">PDF page 41</a></p></div></li><li id="p-4-3-3-2" class="hp c">
+<label><input type="checkbox" id="t-p-4-3-3-2"><b>4.3.3.2</b></label>
+<div><h4>Atom economy</h4><p>Atom economy shows how much of the starting material ends up as useful product. Calculate it from a balanced equation.</p><p class="part"><strong>Higher only:</strong> choosing a reaction route using atom economy, yield, rate, equilibrium and by-products.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=41">PDF page 41</a></p></div></li></ul><ul><li id="p-4-3-4" class="h c">
+<label><input type="checkbox" id="t-p-4-3-4"><b>4.3.4</b></label>
+<div><h4>Using concentrations of solutions in mol/dm³</h4><p>Concentration in mol/dm³: moles or mass of solute in a volume, and finding an unknown concentration from reacting volumes.</p>
+<p class="tags"><span class="th">Higher only</span><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=42">PDF page 42</a></p></div></li><li id="p-4-3-5" class="h c">
+<label><input type="checkbox" id="t-p-4-3-5"><b>4.3.5</b></label>
+<div><h4>Use of amount of substance in relation to volumes of gases</h4><p>One mole of any gas takes up 24 dm³ at room temperature and pressure. Calculate gas volumes from masses and from balanced equations.</p>
+<p class="tags"><span class="th">Higher only</span><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=43">PDF page 43</a></p></div></li></ul></section><section id="topic-4-4"><h2>4.4 Chemical changes</h2><h3>4.4.1 Reactivity of metals</h3><ul><li id="p-4-4-1-1" class="">
+<label><input type="checkbox" id="t-p-4-4-1-1"><b>4.4.1.1</b></label>
+<div><h4>Metal oxides</h4><p>Metals gain oxygen to form oxides, which is oxidation. Reduction is losing oxygen.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=43">PDF page 43</a></p></div></li><li id="p-4-4-1-2" class="">
+<label><input type="checkbox" id="t-p-4-4-1-2"><b>4.4.1.2</b></label>
+<div><h4>The reactivity series</h4><p>The order of potassium, sodium, lithium, calcium, magnesium, zinc, iron and copper, based on how they react with water and dilute acid; link to forming positive ions; displacement.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=44">PDF page 44</a></p></div></li><li id="p-4-4-1-3" class="">
+<label><input type="checkbox" id="t-p-4-4-1-3"><b>4.4.1.3</b></label>
+<div><h4>Extraction of metals and reduction</h4><p>Very unreactive metals are found as the metal. Metals below carbon are extracted by heating the oxide with carbon. Say what is oxidised and what is reduced.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=45">PDF page 45</a></p></div></li><li id="p-4-4-1-4" class="h">
+<label><input type="checkbox" id="t-p-4-4-1-4"><b>4.4.1.4</b></label>
+<div><h4>Oxidation and reduction in terms of electrons</h4><p>Oxidation is losing electrons and reduction is gaining them. Write ionic equations for displacement and spot what is oxidised and reduced.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=45">PDF page 45</a></p></div></li></ul><h3>4.4.2 Reactions of acids</h3><ul><li id="p-4-4-2-1" class="hp">
+<label><input type="checkbox" id="t-p-4-4-2-1"><b>4.4.2.1</b></label>
+<div><h4>Reactions of acids with metals</h4><p>Magnesium, zinc and iron react with hydrochloric and sulfuric acid to make a salt and hydrogen.</p><p class="part"><strong>Higher only:</strong> explaining these as redox reactions by electron transfer.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=46">PDF page 46</a></p></div></li><li id="p-4-4-2-2" class="">
+<label><input type="checkbox" id="t-p-4-4-2-2"><b>4.4.2.2</b></label>
+<div><h4>Neutralisation of acids and salt production</h4><p>Acids react with alkalis and bases to give a salt and water, and with carbonates to give carbon dioxide too. Name the salt and work out its formula from its ions.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=46">PDF page 46</a></p></div></li><li id="p-4-4-2-3" class="">
+<label><input type="checkbox" id="t-p-4-4-2-3"><b>4.4.2.3</b></label>
+<div><h4>Soluble salts</h4><p>How to make a pure, dry soluble salt: react an acid with excess insoluble solid, filter, then crystallise.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=47">PDF page 47</a></p></div></li><li id="p-4-4-2-4" class="">
+<label><input type="checkbox" id="t-p-4-4-2-4"><b>4.4.2.4</b></label>
+<div><h4>The pH scale and neutralisation</h4><p>Acids give H<sup>+</sup> ions and alkalis give OH<sup>−</sup> ions. The 0 to 14 pH scale, how to measure it, and neutralisation as H<sup>+</sup> and OH<sup>−</sup> making water.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=47">PDF page 47</a></p></div></li><li id="p-4-4-2-5" class="hp c">
+<label><input type="checkbox" id="t-p-4-4-2-5"><b>4.4.2.5</b></label>
+<div><h4>Titrations</h4><p>How to carry out a titration with a strong acid and a strong alkali to find accurate reacting volumes.</p><p class="part"><strong>Higher only:</strong> calculating concentrations from titration results in mol/dm³ and g/dm³.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=48">PDF page 48</a></p></div></li><li id="p-4-4-2-6" class="h">
+<label><input type="checkbox" id="t-p-4-4-2-6"><b>4.4.2.6</b></label>
+<div><h4>Strong and weak acids</h4><p>Strong acids ionise completely and weak acids only partly, which is different from concentrated and dilute. Each drop of 1 in pH means ten times more H<sup>+</sup> ions.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=48">PDF page 48</a></p></div></li></ul><h3>4.4.3 Electrolysis</h3><ul><li id="p-4-4-3-1" class="hp">
+<label><input type="checkbox" id="t-p-4-4-3-1"><b>4.4.3.1</b></label>
+<div><h4>The process of electrolysis</h4><p>Molten or dissolved ionic compounds conduct because their ions can move. Positive ions go to the cathode and negative ions to the anode, where they become elements.</p><p class="part"><strong>Higher only:</strong> half equations for the electrodes, throughout 4.4.3.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=49">PDF page 49</a></p></div></li><li id="p-4-4-3-2" class="hp">
+<label><input type="checkbox" id="t-p-4-4-3-2"><b>4.4.3.2</b></label>
+<div><h4>Electrolysis of molten ionic compounds</h4><p>Predict the products when a simple molten ionic compound is electrolysed: metal at the cathode, non-metal at the anode.</p><p class="part"><strong>Higher only:</strong> the half equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=49">PDF page 49</a></p></div></li><li id="p-4-4-3-3" class="hp">
+<label><input type="checkbox" id="t-p-4-4-3-3"><b>4.4.3.3</b></label>
+<div><h4>Using electrolysis to extract metals</h4><p>Why reactive metals need electrolysis and why it uses so much energy. Aluminium: why cryolite is added and why the carbon anodes wear away.</p><p class="part"><strong>Higher only:</strong> the half equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=50">PDF page 50</a></p></div></li><li id="p-4-4-3-4" class="hp">
+<label><input type="checkbox" id="t-p-4-4-3-4"><b>4.4.3.4</b></label>
+<div><h4>Electrolysis of aqueous solutions</h4><p>In solutions, water also supplies H<sup>+</sup> and OH<sup>−</sup> ions. Predict whether you get hydrogen or the metal, and oxygen or a halogen.</p><p class="part"><strong>Higher only:</strong> the half equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=50">PDF page 50</a></p></div></li><li id="p-4-4-3-5" class="h">
+<label><input type="checkbox" id="t-p-4-4-3-5"><b>4.4.3.5</b></label>
+<div><h4>Representation of reactions at electrodes as half equations</h4><p>Reduction happens at the cathode and oxidation at the anode. Write and balance half equations for both.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=51">PDF page 51</a></p></div></li></ul></section><section id="topic-4-5"><h2>4.5 Energy changes</h2><h3>4.5.1 Exothermic and endothermic reactions</h3><ul><li id="p-4-5-1-1" class="">
+<label><input type="checkbox" id="t-p-4-5-1-1"><b>4.5.1.1</b></label>
+<div><h4>Energy transfer during exothermic and endothermic reactions</h4><p>Exothermic reactions warm the surroundings and endothermic ones cool them. Examples, everyday uses such as hand warmers and sports packs, and conservation of energy.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=52">PDF page 52</a></p></div></li><li id="p-4-5-1-2" class="">
+<label><input type="checkbox" id="t-p-4-5-1-2"><b>4.5.1.2</b></label>
+<div><h4>Reaction profiles</h4><p>Activation energy is the minimum needed to react. Draw and read energy profiles for exothermic and endothermic reactions.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=53">PDF page 53</a></p></div></li><li id="p-4-5-1-3" class="h">
+<label><input type="checkbox" id="t-p-4-5-1-3"><b>4.5.1.3</b></label>
+<div><h4>The energy change of reactions</h4><p>Breaking bonds takes in energy and making bonds gives it out. Calculate the overall energy change from bond energies.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=53">PDF page 53</a></p></div></li></ul><h3>4.5.2 Chemical cells and fuel cells</h3><ul><li id="p-4-5-2-1" class="c">
+<label><input type="checkbox" id="t-p-4-5-2-1"><b>4.5.2.1</b></label>
+<div><h4>Cells and batteries</h4><p>How two different metals in an electrolyte make a voltage, what batteries are, and why some can be recharged and others cannot. Interpret voltage data.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=54">PDF page 54</a></p></div></li><li id="p-4-5-2-2" class="hp c">
+<label><input type="checkbox" id="t-p-4-5-2-2"><b>4.5.2.2</b></label>
+<div><h4>Fuel cells</h4><p>A hydrogen fuel cell turns hydrogen and oxygen into water and gives a voltage. Compare it with rechargeable batteries.</p><p class="part"><strong>Higher only:</strong> the half equations at each electrode.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=54">PDF page 54</a></p></div></li></ul></section><section id="topic-4-6"><h2>4.6 The rate and extent of chemical change</h2><h3>4.6.1 Rate of reaction</h3><ul><li id="p-4-6-1-1" class="hp">
+<label><input type="checkbox" id="t-p-4-6-1-1"><b>4.6.1.1</b></label>
+<div><h4>Calculating rates of reactions</h4><p>Calculate mean rate from the amount used or made over time (g/s or cm³/s), draw and read rate graphs, and use tangents.</p><p class="part"><strong>Higher only:</strong> rates in mol/s, and calculating the gradient of a tangent at a given time.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=56">PDF page 56</a></p></div></li><li id="p-4-6-1-2" class="">
+<label><input type="checkbox" id="t-p-4-6-1-2"><b>4.6.1.2</b></label>
+<div><h4>Factors which affect the rates of chemical reactions</h4><p>Recall how concentration, gas pressure, surface area, temperature and catalysts change the rate.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=57">PDF page 57</a></p></div></li><li id="p-4-6-1-3" class="">
+<label><input type="checkbox" id="t-p-4-6-1-3"><b>4.6.1.3</b></label>
+<div><h4>Collision theory and activation energy</h4><p>Particles must collide with enough energy to react. Use collision frequency and energy to explain each factor, including surface area to volume ratio.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=57">PDF page 57</a></p></div></li><li id="p-4-6-1-4" class="">
+<label><input type="checkbox" id="t-p-4-6-1-4"><b>4.6.1.4</b></label>
+<div><h4>Catalysts</h4><p>A catalyst speeds up a reaction without being used up, by giving a route with lower activation energy. Enzymes are biological catalysts. Recognise a catalysed energy profile.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=58">PDF page 58</a></p></div></li></ul><h3>4.6.2 Reversible reactions and dynamic equilibrium</h3><ul><li id="p-4-6-2-1" class="">
+<label><input type="checkbox" id="t-p-4-6-2-1"><b>4.6.2.1</b></label>
+<div><h4>Reversible reactions</h4><p>Some reactions can go both ways, and changing the conditions changes the direction.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=59">PDF page 59</a></p></div></li><li id="p-4-6-2-2" class="">
+<label><input type="checkbox" id="t-p-4-6-2-2"><b>4.6.2.2</b></label>
+<div><h4>Energy changes and reversible reactions</h4><p>If one direction gives out energy, the other takes in the same amount.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=59">PDF page 59</a></p></div></li><li id="p-4-6-2-3" class="">
+<label><input type="checkbox" id="t-p-4-6-2-3"><b>4.6.2.3</b></label>
+<div><h4>Equilibrium</h4><p>In a closed container, equilibrium is reached when the forward and reverse reactions go at the same rate.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=59">PDF page 59</a></p></div></li><li id="p-4-6-2-4" class="h">
+<label><input type="checkbox" id="t-p-4-6-2-4"><b>4.6.2.4</b></label>
+<div><h4>The effect of changing conditions on equilibrium</h4><p>Le Chatelier&#39;s principle: a system at equilibrium shifts to oppose a change in conditions.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=60">PDF page 60</a></p></div></li><li id="p-4-6-2-5" class="h">
+<label><input type="checkbox" id="t-p-4-6-2-5"><b>4.6.2.5</b></label>
+<div><h4>The effect of changing concentration</h4><p>Predict the shift when a reactant or product is added or removed.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=60">PDF page 60</a></p></div></li><li id="p-4-6-2-6" class="h">
+<label><input type="checkbox" id="t-p-4-6-2-6"><b>4.6.2.6</b></label>
+<div><h4>The effect of temperature changes on equilibrium</h4><p>Raising the temperature favours the endothermic direction; lowering it favours the exothermic direction.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=61">PDF page 61</a></p></div></li><li id="p-4-6-2-7" class="h">
+<label><input type="checkbox" id="t-p-4-6-2-7"><b>4.6.2.7</b></label>
+<div><h4>The effect of pressure changes on equilibrium</h4><p>Raising the pressure favours the side with fewer gas molecules; lowering it favours the side with more.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=61">PDF page 61</a></p></div></li></ul></section><section id="topic-4-7"><h2>4.7 Organic chemistry</h2><h3>4.7.1 Carbon compounds as fuels and feedstock</h3><ul><li id="p-4-7-1-1" class="">
+<label><input type="checkbox" id="t-p-4-7-1-1"><b>4.7.1.1</b></label>
+<div><h4>Crude oil, hydrocarbons and alkanes</h4><p>Crude oil formed from ancient plankton and is a mixture, mostly of alkanes. General formula C<sub>n</sub>H<sub>2n+2</sub>; names, formulae and drawings of methane, ethane, propane and butane.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=62">PDF page 62</a></p></div></li><li id="p-4-7-1-2" class="">
+<label><input type="checkbox" id="t-p-4-7-1-2"><b>4.7.1.2</b></label>
+<div><h4>Fractional distillation and petrochemicals</h4><p>How fractional distillation separates crude oil by evaporating and condensing, and what the fractions are used for.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=63">PDF page 63</a></p></div></li><li id="p-4-7-1-3" class="">
+<label><input type="checkbox" id="t-p-4-7-1-3"><b>4.7.1.3</b></label>
+<div><h4>Properties of hydrocarbons</h4><p>How boiling point, viscosity and flammability change with molecule size. Balanced equations for complete combustion.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=63">PDF page 63</a></p></div></li><li id="p-4-7-1-4" class="">
+<label><input type="checkbox" id="t-p-4-7-1-4"><b>4.7.1.4</b></label>
+<div><h4>Cracking and alkenes</h4><p>Why and how long hydrocarbons are cracked (catalytic and steam). Alkenes turn bromine water from orange to colourless. Balance cracking equations.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=64">PDF page 64</a></p></div></li></ul><h3>4.7.2 Reactions of alkenes and alcohols</h3><ul><li id="p-4-7-2-1" class="c">
+<label><input type="checkbox" id="t-p-4-7-2-1"><b>4.7.2.1</b></label>
+<div><h4>Structure and formulae of alkenes</h4><p>Alkenes have a C=C double bond, are unsaturated and follow C<sub>n</sub>H<sub>2n</sub>. Names and drawings of ethene, propene, butene and pentene.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=65">PDF page 65</a></p></div></li><li id="p-4-7-2-2" class="c">
+<label><input type="checkbox" id="t-p-4-7-2-2"><b>4.7.2.2</b></label>
+<div><h4>Reactions of alkenes</h4><p>Alkenes burn with a smoky flame, and add hydrogen, water or halogens across the double bond. Conditions and displayed formulae of the products.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=65">PDF page 65</a></p></div></li><li id="p-4-7-2-3" class="c">
+<label><input type="checkbox" id="t-p-4-7-2-3"><b>4.7.2.3</b></label>
+<div><h4>Alcohols</h4><p>Alcohols contain -OH. How methanol to butanol react with sodium, burn, mix with water and are oxidised; their uses; making ethanol by fermentation.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=66">PDF page 66</a></p></div></li><li id="p-4-7-2-4" class="hp c">
+<label><input type="checkbox" id="t-p-4-7-2-4"><b>4.7.2.4</b></label>
+<div><h4>Carboxylic acids</h4><p>Carboxylic acids contain -COOH. How methanoic to butanoic acid react with carbonates, water and alcohols; the ester ethyl ethanoate.</p><p class="part"><strong>Higher only:</strong> why they are weak acids, in terms of ionisation and pH.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=67">PDF page 67</a></p></div></li></ul><h3>4.7.3 Synthetic and naturally occurring polymers</h3><ul><li id="p-4-7-3-1" class="c">
+<label><input type="checkbox" id="t-p-4-7-3-1"><b>4.7.3.1</b></label>
+<div><h4>Addition polymerisation</h4><p>Many alkene monomers join to make one long polymer with nothing else produced. Draw the repeating unit from the monomer and the other way round.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=68">PDF page 68</a></p></div></li><li id="p-4-7-3-2" class="h c">
+<label><input type="checkbox" id="t-p-4-7-3-2"><b>4.7.3.2</b></label>
+<div><h4>Condensation polymerisation</h4><p>Monomers with two functional groups join and lose a small molecule such as water, as when a polyester forms.</p>
+<p class="tags"><span class="th">Higher only</span><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=69">PDF page 69</a></p></div></li><li id="p-4-7-3-3" class="h c">
+<label><input type="checkbox" id="t-p-4-7-3-3"><b>4.7.3.3</b></label>
+<div><h4>Amino acids</h4><p>Amino acids have two functional groups and join by condensation to make polypeptides and proteins.</p>
+<p class="tags"><span class="th">Higher only</span><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=70">PDF page 70</a></p></div></li><li id="p-4-7-3-4" class="c">
+<label><input type="checkbox" id="t-p-4-7-3-4"><b>4.7.3.4</b></label>
+<div><h4>DNA (deoxyribonucleic acid) and other naturally occurring polymers</h4><p>DNA is a double helix of two chains made from four nucleotides. Know the monomers of DNA, proteins, starch and cellulose.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=70">PDF page 70</a></p></div></li></ul></section><section id="topic-4-8"><h2>4.8 Chemical analysis</h2><h3>4.8.1 Purity, formulations and chromatography</h3><ul><li id="p-4-8-1-1" class="">
+<label><input type="checkbox" id="t-p-4-8-1-1"><b>4.8.1.1</b></label>
+<div><h4>Pure substances</h4><p>In chemistry, pure means one element or compound only. Use melting and boiling points to tell pure from impure.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=71">PDF page 71</a></p></div></li><li id="p-4-8-1-2" class="">
+<label><input type="checkbox" id="t-p-4-8-1-2"><b>4.8.1.2</b></label>
+<div><h4>Formulations</h4><p>A formulation is a mixture designed as a useful product with measured amounts of each part, such as paint, medicine or alloys.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=71">PDF page 71</a></p></div></li><li id="p-4-8-1-3" class="">
+<label><input type="checkbox" id="t-p-4-8-1-3"><b>4.8.1.3</b></label>
+<div><h4>Chromatography</h4><p>How stationary and mobile phases separate a mixture. Calculate and use Rf values; a pure substance gives one spot in any solvent.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=72">PDF page 72</a></p></div></li></ul><h3>4.8.2 Identification of common gases</h3><ul><li id="p-4-8-2-1" class="">
+<label><input type="checkbox" id="t-p-4-8-2-1"><b>4.8.2.1</b></label>
+<div><h4>Test for hydrogen</h4><p>Hydrogen: a burning splint gives a pop.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=72">PDF page 72</a></p></div></li><li id="p-4-8-2-2" class="">
+<label><input type="checkbox" id="t-p-4-8-2-2"><b>4.8.2.2</b></label>
+<div><h4>Test for oxygen</h4><p>Oxygen: a glowing splint relights.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=73">PDF page 73</a></p></div></li><li id="p-4-8-2-3" class="">
+<label><input type="checkbox" id="t-p-4-8-2-3"><b>4.8.2.3</b></label>
+<div><h4>Test for carbon dioxide</h4><p>Carbon dioxide: limewater turns cloudy.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=73">PDF page 73</a></p></div></li><li id="p-4-8-2-4" class="">
+<label><input type="checkbox" id="t-p-4-8-2-4"><b>4.8.2.4</b></label>
+<div><h4>Test for chlorine</h4><p>Chlorine: damp litmus paper is bleached white.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=73">PDF page 73</a></p></div></li></ul><h3>4.8.3 Identification of ions by chemical and spectroscopic means</h3><ul><li id="p-4-8-3-1" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-1"><b>4.8.3.1</b></label>
+<div><h4>Flame tests</h4><p>Flame colours: lithium crimson, sodium yellow, potassium lilac, calcium orange-red, copper green. In mixtures one colour can hide another.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=73">PDF page 73</a></p></div></li><li id="p-4-8-3-2" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-2"><b>4.8.3.2</b></label>
+<div><h4>Metal hydroxides</h4><p>Sodium hydroxide gives coloured or white precipitates with metal ions: copper(II) blue, iron(II) green, iron(III) brown; aluminium, calcium and magnesium white, and only aluminium&#39;s dissolves in excess. Write the equations.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=74">PDF page 74</a></p></div></li><li id="p-4-8-3-3" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-3"><b>4.8.3.3</b></label>
+<div><h4>Carbonates</h4><p>Carbonates fizz with dilute acid, giving carbon dioxide that turns limewater cloudy.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=74">PDF page 74</a></p></div></li><li id="p-4-8-3-4" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-4"><b>4.8.3.4</b></label>
+<div><h4>Halides</h4><p>Silver nitrate with dilute nitric acid: chloride white, bromide cream, iodide yellow.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=74">PDF page 74</a></p></div></li><li id="p-4-8-3-5" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-5"><b>4.8.3.5</b></label>
+<div><h4>Sulfates</h4><p>Barium chloride with dilute hydrochloric acid gives a white precipitate with sulfates.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=74">PDF page 74</a></p></div></li><li id="p-4-8-3-6" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-6"><b>4.8.3.6</b></label>
+<div><h4>Instrumental methods</h4><p>Machine-based methods are accurate, sensitive and fast compared with chemical tests.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=75">PDF page 75</a></p></div></li><li id="p-4-8-3-7" class="c">
+<label><input type="checkbox" id="t-p-4-8-3-7"><b>4.8.3.7</b></label>
+<div><h4>Flame emission spectroscopy</h4><p>Flame emission spectroscopy gives a line spectrum that identifies metal ions and measures their concentration. Match a result to reference spectra.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=75">PDF page 75</a></p></div></li></ul></section><section id="topic-4-9"><h2>4.9 Chemistry of the atmosphere</h2><h3>4.9.1 The composition and evolution of the Earth&#39;s atmosphere</h3><ul><li id="p-4-9-1-1" class="">
+<label><input type="checkbox" id="t-p-4-9-1-1"><b>4.9.1.1</b></label>
+<div><h4>The proportions of different gases in the atmosphere</h4><p>Today&#39;s air is about 80% nitrogen and 20% oxygen, with small amounts of other gases, and has been similar for 200 million years.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=76">PDF page 76</a></p></div></li><li id="p-4-9-1-2" class="">
+<label><input type="checkbox" id="t-p-4-9-1-2"><b>4.9.1.2</b></label>
+<div><h4>The Earth&#39;s early atmosphere</h4><p>One theory: volcanoes released carbon dioxide, water vapour and nitrogen, and the oceans then formed and dissolved carbon dioxide. Why the evidence is limited, and how to weigh up theories.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=76">PDF page 76</a></p></div></li><li id="p-4-9-1-3" class="">
+<label><input type="checkbox" id="t-p-4-9-1-3"><b>4.9.1.3</b></label>
+<div><h4>How oxygen increased</h4><p>Algae, then plants, released oxygen by photosynthesis from about 2.7 billion years ago, which let animals evolve.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=77">PDF page 77</a></p></div></li><li id="p-4-9-1-4" class="">
+<label><input type="checkbox" id="t-p-4-9-1-4"><b>4.9.1.4</b></label>
+<div><h4>How carbon dioxide decreased</h4><p>Photosynthesis, sedimentary rocks and fossil fuels locked away carbon. How limestone, coal, crude oil and natural gas formed.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=77">PDF page 77</a></p></div></li></ul><h3>4.9.2 Carbon dioxide and methane as greenhouse gases</h3><ul><li id="p-4-9-2-1" class="">
+<label><input type="checkbox" id="t-p-4-9-2-1"><b>4.9.2.1</b></label>
+<div><h4>Greenhouse gases</h4><p>Water vapour, carbon dioxide and methane keep Earth warm. Explain the greenhouse effect using short and long wavelength radiation.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=77">PDF page 77</a></p></div></li><li id="p-4-9-2-2" class="">
+<label><input type="checkbox" id="t-p-4-9-2-2"><b>4.9.2.2</b></label>
+<div><h4>Human activities which contribute to an increase in greenhouse gases in the atmosphere</h4><p>Two human sources each of carbon dioxide and methane. How to judge evidence on climate change, why models are uncertain, and why peer review matters.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=78">PDF page 78</a></p></div></li><li id="p-4-9-2-3" class="">
+<label><input type="checkbox" id="t-p-4-9-2-3"><b>4.9.2.3</b></label>
+<div><h4>Global climate change</h4><p>Describe four possible effects of climate change and discuss their scale, risk and impact on the environment.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=78">PDF page 78</a></p></div></li><li id="p-4-9-2-4" class="">
+<label><input type="checkbox" id="t-p-4-9-2-4"><b>4.9.2.4</b></label>
+<div><h4>The carbon footprint and its reduction</h4><p>The total greenhouse gases from a product, service or event over its whole life; ways to cut it, and why that can be hard.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=79">PDF page 79</a></p></div></li></ul><h3>4.9.3 Common atmospheric pollutants and their sources</h3><ul><li id="p-4-9-3-1" class="">
+<label><input type="checkbox" id="t-p-4-9-3-1"><b>4.9.3.1</b></label>
+<div><h4>Atmospheric pollutants from fuels</h4><p>How burning fuels makes carbon monoxide, soot, sulfur dioxide and nitrogen oxides. Predict the products from the fuel and the conditions.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=79">PDF page 79</a></p></div></li><li id="p-4-9-3-2" class="">
+<label><input type="checkbox" id="t-p-4-9-3-2"><b>4.9.3.2</b></label>
+<div><h4>Properties and effects of atmospheric pollutants</h4><p>What each pollutant does: carbon monoxide is toxic and hard to notice, sulfur dioxide and nitrogen oxides cause breathing problems and acid rain, particulates cause global dimming and harm health.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=80">PDF page 80</a></p></div></li></ul></section><section id="topic-4-10"><h2>4.10 Using resources</h2><h3>4.10.1 Using the Earth&#39;s resources and obtaining potable water</h3><ul><li id="p-4-10-1-1" class="">
+<label><input type="checkbox" id="t-p-4-10-1-1"><b>4.10.1.1</b></label>
+<div><h4>Using the Earth&#39;s resources and sustainable development</h4><p>Finite and renewable resources, natural products replaced by synthetic ones, and what sustainable development means. Read resource data from charts and tables.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=81">PDF page 81</a></p></div></li><li id="p-4-10-1-2" class="">
+<label><input type="checkbox" id="t-p-4-10-1-2"><b>4.10.1.2</b></label>
+<div><h4>Potable water</h4><p>Potable water is safe to drink but not chemically pure. How fresh water is filtered and sterilised, and how sea water is desalinated.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=82">PDF page 82</a></p></div></li><li id="p-4-10-1-3" class="">
+<label><input type="checkbox" id="t-p-4-10-1-3"><b>4.10.1.3</b></label>
+<div><h4>Waste water treatment</h4><p>The stages of sewage treatment, and how easy it is to get drinking water from waste, ground or salt water.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=83">PDF page 83</a></p></div></li><li id="p-4-10-1-4" class="h">
+<label><input type="checkbox" id="t-p-4-10-1-4"><b>4.10.1.4</b></label>
+<div><h4>Alternative methods of extracting metals</h4><p>Getting copper from low-grade ores with plants (phytomining) or bacteria (bioleaching), then displacement or electrolysis. Weigh up the pros and cons.</p>
+<p class="tags"><span class="th">Higher only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=83">PDF page 83</a></p></div></li></ul><h3>4.10.2 Life cycle assessment and recycling</h3><ul><li id="p-4-10-2-1" class="">
+<label><input type="checkbox" id="t-p-4-10-2-1"><b>4.10.2.1</b></label>
+<div><h4>Life cycle assessment</h4><p>Judge a product&#39;s environmental impact from raw materials to disposal. Compare paper and plastic bags, and explain why such assessments are not fully objective.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=84">PDF page 84</a></p></div></li><li id="p-4-10-2-2" class="">
+<label><input type="checkbox" id="t-p-4-10-2-2"><b>4.10.2.2</b></label>
+<div><h4>Ways of reducing the use of resources</h4><p>How reducing, reusing and recycling glass, metals and other materials saves resources and energy.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=85">PDF page 85</a></p></div></li></ul><h3>4.10.3 Using materials</h3><ul><li id="p-4-10-3-1" class="c">
+<label><input type="checkbox" id="t-p-4-10-3-1"><b>4.10.3.1</b></label>
+<div><h4>Corrosion and its prevention</h4><p>Rusting needs both air and water. Barriers such as paint or grease, aluminium&#39;s oxide layer, and sacrificial protection with zinc. Experiments that show what rusting needs.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=85">PDF page 85</a></p></div></li><li id="p-4-10-3-2" class="c">
+<label><input type="checkbox" id="t-p-4-10-3-2"><b>4.10.3.2</b></label>
+<div><h4>Alloys as useful materials</h4><p>What bronze, brass, gold alloys, steels and aluminium alloys are made of and used for. Carats and percentages of gold.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=86">PDF page 86</a></p></div></li><li id="p-4-10-3-3" class="c">
+<label><input type="checkbox" id="t-p-4-10-3-3"><b>4.10.3.3</b></label>
+<div><h4>Ceramics, polymers and composites</h4><p>Glass, clay ceramics, polymers and composites: how they are made, how structure affects properties, thermosoftening against thermosetting, and choosing a material for a job.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=87">PDF page 87</a></p></div></li></ul><h3>4.10.4 The Haber process and the use of NPK fertilisers</h3><ul><li id="p-4-10-4-1" class="hp c">
+<label><input type="checkbox" id="t-p-4-10-4-1"><b>4.10.4.1</b></label>
+<div><h4>The Haber process</h4><p>Making ammonia from nitrogen and hydrogen with an iron catalyst at about 450 °C and 200 atmospheres. Where the gases come from, and why leftovers are recycled.</p><p class="part"><strong>Higher only:</strong> using equilibrium and rate graphs to explain the compromise conditions and costs.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=88">PDF page 88</a></p></div></li><li id="p-4-10-4-2" class="c">
+<label><input type="checkbox" id="t-p-4-10-4-2"><b>4.10.4.2</b></label>
+<div><h4>Production and uses of NPK fertilisers</h4><p>NPK fertilisers supply nitrogen, phosphorus and potassium. Where the raw materials come from, the salts made from phosphate rock, and industrial against laboratory production.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=89">PDF page 89</a></p></div></li></ul></section>
+<section id="practical"><h2>Required practicals</h2><ul><li id="p-RP1" class="">
+<label><input type="checkbox" id="t-p-RP1"><b>RP1</b></label>
+<div><h4>Required practical 1</h4><p>Make pure, dry crystals of a soluble salt from an insoluble oxide or carbonate.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=103">PDF page 103</a></p></div></li><li id="p-RP2" class="hp c">
+<label><input type="checkbox" id="t-p-RP2"><b>RP2</b></label>
+<div><h4>Required practical 2</h4><p>Use titration to find the volumes of a strong acid and a strong alkali that react exactly.</p><p class="part"><strong>Higher only:</strong> working out the unknown concentration in mol/dm³ and g/dm³.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=103">PDF page 103</a></p></div></li><li id="p-RP3" class="">
+<label><input type="checkbox" id="t-p-RP3"><b>RP3</b></label>
+<div><h4>Required practical 3</h4><p>Electrolyse solutions with inert electrodes, after predicting what will form.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=104">PDF page 104</a></p></div></li><li id="p-RP4" class="">
+<label><input type="checkbox" id="t-p-RP4"><b>RP4</b></label>
+<div><h4>Required practical 4</h4><p>Investigate what affects the temperature change when solutions react.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=105">PDF page 105</a></p></div></li><li id="p-RP5" class="">
+<label><input type="checkbox" id="t-p-RP5"><b>RP5</b></label>
+<div><h4>Required practical 5</h4><p>Investigate how concentration affects rate, by collecting gas and by timing a colour or cloudiness change.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=105">PDF page 105</a></p></div></li><li id="p-RP6" class="">
+<label><input type="checkbox" id="t-p-RP6"><b>RP6</b></label>
+<div><h4>Required practical 6</h4><p>Use paper chromatography to separate coloured substances and calculate Rf values.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=106">PDF page 106</a></p></div></li><li id="p-RP7" class="c">
+<label><input type="checkbox" id="t-p-RP7"><b>RP7</b></label>
+<div><h4>Required practical 7</h4><p>Use flame tests and chemical tests to identify the ions in unknown compounds.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=107">PDF page 107</a></p></div></li><li id="p-RP8" class="">
+<label><input type="checkbox" id="t-p-RP8"><b>RP8</b></label>
+<div><h4>Required practical 8</h4><p>Test water samples for pH and dissolved solids, and purify water by distillation.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=107">PDF page 107</a></p></div></li></ul></section>
+<section id="key-ideas"><h2>4.11 Key ideas</h2><p class="note">AQA adds this short summary after topic 4.10. It repeats ideas from the ten topics, so it needs no separate cards.</p><ul><li id="p-4-11" class="">
+<label><input type="checkbox" id="t-p-4-11"><b>4.11</b></label>
+<div><h4>Key ideas</h4><p>The big ideas behind every topic: atoms, periodic patterns, bonding, structure, rates, the three kinds of reaction, and conservation of energy. AQA tests these across both papers.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=89">PDF page 89</a></p></div></li></ul></section>
+<section id="working-scientifically"><h2>Working scientifically</h2><p class="note">Skills tested through every topic. In AQA’s codes, WS is working scientifically, MS is maths skills and AT is apparatus and techniques.</p><ul><li id="p-WS-1-1" class="">
+<label><input type="checkbox" id="t-p-WS-1-1"><b>WS 1.1</b></label>
+<div><h4></h4><p>Explain how and why scientific ideas change when new evidence appears.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=11">PDF page 11</a></p></div></li><li id="p-WS-1-2" class="">
+<label><input type="checkbox" id="t-p-WS-1-2"><b>WS 1.2</b></label>
+<div><h4></h4><p>Use models such as diagrams, 3D models and equations to explain and predict, and know their limits.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=11">PDF page 11</a></p></div></li><li id="p-WS-1-3" class="">
+<label><input type="checkbox" id="t-p-WS-1-3"><b>WS 1.3</b></label>
+<div><h4></h4><p>Know what science can and cannot settle, and discuss ethical questions.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=12">PDF page 12</a></p></div></li><li id="p-WS-1-4" class="">
+<label><input type="checkbox" id="t-p-WS-1-4"><b>WS 1.4</b></label>
+<div><h4></h4><p>Explain uses of science and judge their personal, social, economic and environmental effects.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=12">PDF page 12</a></p></div></li><li id="p-WS-1-5" class="">
+<label><input type="checkbox" id="t-p-WS-1-5"><b>WS 1.5</b></label>
+<div><h4></h4><p>Weigh up risks in the lab and in life, and why people&#39;s sense of risk can differ from the data.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=12">PDF page 12</a></p></div></li><li id="p-WS-1-6" class="">
+<label><input type="checkbox" id="t-p-WS-1-6"><b>WS 1.6</b></label>
+<div><h4></h4><p>Know why results are peer reviewed and why media reports may mislead.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=12">PDF page 12</a></p></div></li><li id="p-WS-2-1" class="">
+<label><input type="checkbox" id="t-p-WS-2-1"><b>WS 2.1</b></label>
+<div><h4></h4><p>Turn a scientific idea into a hypothesis you can test.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=12">PDF page 12</a></p></div></li><li id="p-WS-2-2" class="">
+<label><input type="checkbox" id="t-p-WS-2-2"><b>WS 2.2</b></label>
+<div><h4></h4><p>Plan an experiment, including independent, dependent and control variables.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-2-3" class="">
+<label><input type="checkbox" id="t-p-WS-2-3"><b>WS 2.3</b></label>
+<div><h4></h4><p>Choose suitable equipment and techniques, and say why.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-2-4" class="">
+<label><input type="checkbox" id="t-p-WS-2-4"><b>WS 2.4</b></label>
+<div><h4></h4><p>Work accurately and safely: name the hazards and how to reduce them.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-2-5" class="">
+<label><input type="checkbox" id="t-p-WS-2-5"><b>WS 2.5</b></label>
+<div><h4></h4><p>Take samples that fairly represent the whole.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-2-6" class="">
+<label><input type="checkbox" id="t-p-WS-2-6"><b>WS 2.6</b></label>
+<div><h4></h4><p>Read scales and record measurements properly.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-2-7" class="">
+<label><input type="checkbox" id="t-p-WS-2-7"><b>WS 2.7</b></label>
+<div><h4></h4><p>Judge a method and suggest improvements.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=13">PDF page 13</a></p></div></li><li id="p-WS-3-1" class="">
+<label><input type="checkbox" id="t-p-WS-3-1"><b>WS 3.1</b></label>
+<div><h4></h4><p>Present data in suitable tables, charts and graphs.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-2" class="">
+<label><input type="checkbox" id="t-p-WS-3-2"><b>WS 3.2</b></label>
+<div><h4></h4><p>Turn data from one form into another, such as graph to numbers.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-3" class="">
+<label><input type="checkbox" id="t-p-WS-3-3"><b>WS 3.3</b></label>
+<div><h4></h4><p>Do the maths on results: means, ranges, gradients and significant figures.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-4" class="">
+<label><input type="checkbox" id="t-p-WS-3-4"><b>WS 3.4</b></label>
+<div><h4></h4><p>Show the spread of results and estimate uncertainty.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-5" class="">
+<label><input type="checkbox" id="t-p-WS-3-5"><b>WS 3.5</b></label>
+<div><h4></h4><p>Spot patterns and draw conclusions from data.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-6" class="">
+<label><input type="checkbox" id="t-p-WS-3-6"><b>WS 3.6</b></label>
+<div><h4></h4><p>Say how well the data supports a hypothesis.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=14">PDF page 14</a></p></div></li><li id="p-WS-3-7" class="">
+<label><input type="checkbox" id="t-p-WS-3-7"><b>WS 3.7</b></label>
+<div><h4></h4><p>Judge accuracy, precision, repeatability and reproducibility, and spot random and systematic errors.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=15">PDF page 15</a></p></div></li><li id="p-WS-3-8" class="">
+<label><input type="checkbox" id="t-p-WS-3-8"><b>WS 3.8</b></label>
+<div><h4></h4><p>Explain an investigation and its conclusions clearly.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=15">PDF page 15</a></p></div></li><li id="p-WS-4-1" class="">
+<label><input type="checkbox" id="t-p-WS-4-1"><b>WS 4.1</b></label>
+<div><h4></h4><p>Use scientific words correctly.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li><li id="p-WS-4-2" class="">
+<label><input type="checkbox" id="t-p-WS-4-2"><b>WS 4.2</b></label>
+<div><h4></h4><p>Know why quantities matter and how they are measured.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li><li id="p-WS-4-3" class="">
+<label><input type="checkbox" id="t-p-WS-4-3"><b>WS 4.3</b></label>
+<div><h4></h4><p>Use standard scientific units and chemical names.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li><li id="p-WS-4-4" class="">
+<label><input type="checkbox" id="t-p-WS-4-4"><b>WS 4.4</b></label>
+<div><h4></h4><p>Use prefixes and powers of ten, from nano to tera.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li><li id="p-WS-4-5" class="">
+<label><input type="checkbox" id="t-p-WS-4-5"><b>WS 4.5</b></label>
+<div><h4></h4><p>Convert between units.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li><li id="p-WS-4-6" class="">
+<label><input type="checkbox" id="t-p-WS-4-6"><b>WS 4.6</b></label>
+<div><h4></h4><p>Give answers to a sensible number of significant figures.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=16">PDF page 16</a></p></div></li></ul></section>
+<section id="maths"><h2>Maths skills</h2><p class="note">AQA skips some letters on purpose.</p><ul><li id="p-MS-1a" class="">
+<label><input type="checkbox" id="t-p-MS-1a"><b>MS 1a</b></label>
+<div><h4></h4><p>Work with decimals.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-1b" class="">
+<label><input type="checkbox" id="t-p-MS-1b"><b>MS 1b</b></label>
+<div><h4></h4><p>Work with standard form.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-1c" class="">
+<label><input type="checkbox" id="t-p-MS-1c"><b>MS 1c</b></label>
+<div><h4></h4><p>Use ratios, fractions and percentages.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-1d" class="">
+<label><input type="checkbox" id="t-p-MS-1d"><b>MS 1d</b></label>
+<div><h4></h4><p>Estimate the answer to a simple calculation.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-2a" class="">
+<label><input type="checkbox" id="t-p-MS-2a"><b>MS 2a</b></label>
+<div><h4></h4><p>Use the right number of significant figures.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-2b" class="">
+<label><input type="checkbox" id="t-p-MS-2b"><b>MS 2b</b></label>
+<div><h4></h4><p>Calculate a mean.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-2c" class="">
+<label><input type="checkbox" id="t-p-MS-2c"><b>MS 2c</b></label>
+<div><h4></h4><p>Draw and read frequency tables, bar charts and histograms.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-2h" class="">
+<label><input type="checkbox" id="t-p-MS-2h"><b>MS 2h</b></label>
+<div><h4></h4><p>Compare sizes using powers of ten.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-3a" class="">
+<label><input type="checkbox" id="t-p-MS-3a"><b>MS 3a</b></label>
+<div><h4></h4><p>Use the symbols =, &#60;, &#60;&#60;, &#62;&#62;, &#62;, ∝ and ~.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-3b" class="">
+<label><input type="checkbox" id="t-p-MS-3b"><b>MS 3b</b></label>
+<div><h4></h4><p>Rearrange an equation.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-3c" class="">
+<label><input type="checkbox" id="t-p-MS-3c"><b>MS 3c</b></label>
+<div><h4></h4><p>Put numbers and units into an equation.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-4a" class="">
+<label><input type="checkbox" id="t-p-MS-4a"><b>MS 4a</b></label>
+<div><h4></h4><p>Move between graphs and numbers.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-4b" class="">
+<label><input type="checkbox" id="t-p-MS-4b"><b>MS 4b</b></label>
+<div><h4></h4><p>Know that y = mx + c is a straight line.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-4c" class="">
+<label><input type="checkbox" id="t-p-MS-4c"><b>MS 4c</b></label>
+<div><h4></h4><p>Plot a graph of two variables.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-4d" class="">
+<label><input type="checkbox" id="t-p-MS-4d"><b>MS 4d</b></label>
+<div><h4></h4><p>Find the gradient and intercept of a straight line.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-4e" class="">
+<label><input type="checkbox" id="t-p-MS-4e"><b>MS 4e</b></label>
+<div><h4></h4><p>Draw a tangent to a curve and use its gradient as a rate.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-5b" class="">
+<label><input type="checkbox" id="t-p-MS-5b"><b>MS 5b</b></label>
+<div><h4></h4><p>Picture and draw shapes in 2D and 3D.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li><li id="p-MS-5c" class="">
+<label><input type="checkbox" id="t-p-MS-5c"><b>MS 5c</b></label>
+<div><h4></h4><p>Calculate areas, and the surface area and volume of cubes.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=99">PDF page 99</a></p></div></li></ul></section>
+<section id="apparatus"><h2>Apparatus and techniques</h2><p class="note">Practical skills. AQA says these are assessed on both papers.</p><ul><li id="p-AT-1" class="">
+<label><input type="checkbox" id="t-p-AT-1"><b>AT 1</b></label>
+<div><h4></h4><p>Measure mass, time, temperature and volume accurately.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-2" class="">
+<label><input type="checkbox" id="t-p-AT-2"><b>AT 2</b></label>
+<div><h4></h4><p>Heat things safely with a Bunsen burner, water bath or electric heater.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-3" class="">
+<label><input type="checkbox" id="t-p-AT-3"><b>AT 3</b></label>
+<div><h4></h4><p>Carry out and follow reactions, including measuring pH.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-4" class="">
+<label><input type="checkbox" id="t-p-AT-4"><b>AT 4</b></label>
+<div><h4></h4><p>Purify and separate mixtures: evaporating, filtering, crystallising, chromatography and distilling.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-5" class="">
+<label><input type="checkbox" id="t-p-AT-5"><b>AT 5</b></label>
+<div><h4></h4><p>Observe reactions, including temperature change and rate.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-6" class="">
+<label><input type="checkbox" id="t-p-AT-6"><b>AT 6</b></label>
+<div><h4></h4><p>Handle and mix gases, liquids and solids safely.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-7" class="">
+<label><input type="checkbox" id="t-p-AT-7"><b>AT 7</b></label>
+<div><h4></h4><p>Set up electrochemical cells.</p>
+<p class="tags"><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li><li id="p-AT-8" class="c">
+<label><input type="checkbox" id="t-p-AT-8"><b>AT 8</b></label>
+<div><h4></h4><p>Identify unknowns with gas, flame and precipitate tests, and find concentrations of strong acids and alkalis.</p>
+<p class="tags"><span class="tc">Chemistry only</span><a href="https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF#page=102">PDF page 102</a></p></div></li></ul></section>
+</main>
+<script>{
+const KEY='spec-checklist-aqa-chemistry-8462',main=document.querySelector('main'),out=document.querySelector('output')
+let s={ticked:[],show:'all'}
+try{s={...s,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+const boxes=[...document.querySelectorAll('li input')],on=new Set(s.ticked)
+const draw=()=>{for(const b of boxes){const li=b.closest('li');b.checked=on.has(li.id);li.classList.toggle('done',b.checked);document.querySelector('[data-for="'+li.id+'"]')?.classList.toggle('done',b.checked)}
+out.textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' ticked';main.dataset.show=s.show
+for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.dataset.f===s.show)
+for(const e of document.querySelectorAll('main ul,main section')){e.hidden=false;const seen=[...e.querySelectorAll('li')].some(l=>getComputedStyle(l).display!=='none');e.hidden=!seen;if(e.tagName==='UL'&&e.previousElementSibling?.tagName==='H3')e.previousElementSibling.hidden=!seen}}
+const save=()=>{s.ticked=[...on];try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}draw()}
+for(const b of boxes)b.addEventListener('change',()=>{const id=b.closest('li').id;b.checked?on.add(id):on.delete(id);save()})
+for(const b of document.querySelectorAll('.bar button'))b.addEventListener('click',()=>{s.show=b.dataset.f;save()})
+for(const a of document.querySelectorAll('.cell,.tn'))a.addEventListener('click',()=>{if(s.show!=='all'){s.show='all';save()}})
+draw()
+}</script></body></html>
